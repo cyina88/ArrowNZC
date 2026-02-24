@@ -1,0 +1,8 @@
+
+import management
+	> tests for general mapping MTD
+	> test for waste and water > example TMD
+	> custom time splitting
+	> procurement items enabled
+	> custom setting for batch size
+	> batch cmp to not break on aborted job

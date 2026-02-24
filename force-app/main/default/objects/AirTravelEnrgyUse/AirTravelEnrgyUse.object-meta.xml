@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fields>
+        <fullName>ImportRecord__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <description>The import record this record was generated from</description>
+        <externalId>false</externalId>
+        <inlineHelpText>The import record this record was generated from</inlineHelpText>
+        <label>Import Record</label>
+        <referenceTo>ImportRecord__c</referenceTo>
+        <relationshipLabel>Air Travel Energy Use</relationshipLabel>
+        <relationshipName>AirTravelEnergyUse</relationshipName>
+        <required>false</required>
+        <trackHistory>false</trackHistory>
+        <type>Lookup</type>
+    </fields>
+</CustomObject>

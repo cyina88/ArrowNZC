@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>template to specify what fields should be unit converted and turned into what values</description>
+    <fields>
+        <fullName>Allowed_unit__c</fullName>
+        <description>The allowed unit for requested field</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The allowed unit for requested field</inlineHelpText>
+        <label>Allowed unit</label>
+        <length>150</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>ConsumptionSetting__c</fullName>
+        <description>The parent consumption template this unit conversion applies to</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The parent consumption template this unit conversion applies to</inlineHelpText>
+        <label>Consumption Setting</label>
+        <referenceTo>ConsumptionSetting__mdt</referenceTo>
+        <relationshipLabel>Consumption Unit Conversions</relationshipLabel>
+        <relationshipName>ConsumptionUnitConversions</relationshipName>
+        <required>false</required>
+        <type>MetadataRelationship</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Source_unit_field_name__c</fullName>
+        <description>The field name to look in for the source records current unit</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The field name to look in for the source records current unit</inlineHelpText>
+        <label>Source unit field name</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Source_value_field_name__c</fullName>
+        <description>The field name to look in for numerical value to convert</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The field name to look in for numerical value to convert</inlineHelpText>
+        <label>Source value field name</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <label>Consumption Unit Conversion</label>
+    <pluralLabel>Consumption Unit Conversions</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

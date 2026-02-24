@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>instructions for code of what fields to move where when converting from Import record to an energy use record</description>
+    <fields>
+        <fullName>ConsumptionSetting__c</fullName>
+        <description>The parent consumption template this mapping applies to</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The parent consumption template this mapping applies to</inlineHelpText>
+        <label>Consumption Setting</label>
+        <referenceTo>ConsumptionSetting__mdt</referenceTo>
+        <relationshipLabel>Consumption Mappings</relationshipLabel>
+        <relationshipName>ConsumptionMappings</relationshipName>
+        <required>false</required>
+        <type>MetadataRelationship</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Default__c</fullName>
+        <description>The default value to apply if no data exists in the field</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The default value to apply if no data exists in the field</inlineHelpText>
+        <label>Default value</label>
+        <length>150</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>FromName__c</fullName>
+        <description>the api field name on an import record we want to pull data out of.</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>the api field name on an import record we want to pull data out of.</inlineHelpText>
+        <label>From field name</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>TooName__c</fullName>
+        <description>The api field name we want to map to on the new EUR energy record</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The api field name we want to map to on the new EUR energy record</inlineHelpText>
+        <label>Too field name</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <label>Consumption Mapping</label>
+    <pluralLabel>Consumption Mappings</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

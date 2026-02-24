@@ -1,0 +1,147 @@
+﻿________________
+
+
+________________
+
+
+2. DATA QUALITY & VALIDATION
+US-014: Flag Estimated vs. Measured Data
+* As an ESG Analyst
+* I want to mark data as estimated or measured
+* So that data quality is transparent for reporting and audit
+Acceptance Criteria:
+* Checkbox/flag to differentiate estimated vs. measured
+* Mandatory field for all emission entries
+* Visible in reports and exports
+* Supports audit trail requirements
+________________
+
+
+US-015: Centralize Evidence Management
+* As an ESG Team Member
+* I want to attach source documents directly to emission records
+* So that evidence is centralized and accessible for assurance/audit
+Acceptance Criteria:
+* Supports file attachments (utility bills, invoices, reports)
+* Links evidence to specific emission entries
+* Searchable and filterable by facility, period, type
+* Role-based access control
+________________
+
+
+US-016: Document Emission Fluctuations
+* As an ESG Analyst
+* I want to record explanations for significant emission changes
+* So that auditors and stakeholders understand variations
+Acceptance Criteria:
+* Free-text field for explanations on emission records
+* Captures context (e.g., "office merger," "new lease")
+* Searchable notes repository
+* Links to related records
+US-080: Detect and Investigate Year-on-Year Data Fluctuations
+* As an ESG Analyst
+* I want the system to automatically flag significant year-on-year data fluctuations for each emission source, platform, and country
+* So that I can investigate and document reasons for material changes before disclosure
+Acceptance Criteria:
+* Configurable flagging threshold (e.g., ±20% YoY change)
+* Automatically highlights flagged rows in the Carbon Reporting analysis view
+* Analyst can document an explanation for each flagged fluctuation (links to US-016)
+* Fluctuation report filterable by scope, platform, country, and year
+* Distinguishes between structural changes, methodology changes, and data quality issues
+* Explanations retained and visible in audit trail
+________________
+
+
+________________
+
+
+3. ESG KPI MANAGEMENT
+3.1 KPI Entry
+US-018: Enter ESG KPIs Quarterly
+* As a Business Owner
+* I want to enter ESG KPIs into the system each quarter
+* So that data is collected consistently for TDR and committee reporting
+Acceptance Criteria:
+* Supports ~60 KPIs across investment, HR, finance, infosec
+* Quarterly data entry cadence
+* Includes both quantitative and qualitative metrics
+* Platform-level and group-level entry options
+________________
+
+
+US-081: Enter Quarterly KPIs as a Business Owner
+* As a Business Owner
+* I want to log in and enter my platform's ESG KPIs directly into the system each quarter
+* So that I can fulfil data submission obligations for TDR, ESG Committee, and external reports without manual email exchanges
+Acceptance Criteria:
+* Business Owner can view only the KPIs assigned to their platform
+* Entry form reflects the ESG KPI definitions spreadsheet as the authoritative source
+* Supports both quantitative (numeric) and qualitative (text/narrative) KPI types
+* Submission is time-stamped and attributed to the logged-in user
+* System prevents submission of incomplete mandatory fields
+* Quarterly submission cycle is pre-configured and visible to the user
+________________
+
+
+US-082: Enter KPIs for Platform-Specific Externally Reported Metrics
+* As a Business Owner
+* I want to enter platform-specific KPIs that are reported externally (e.g. Net Promoter Score, customer satisfaction) separately for my platform
+* So that metrics with different methodologies per platform are captured correctly and not aggregated incorrectly at group level
+Acceptance Criteria:
+* KPIs flagged as "platform-reported" are presented to the relevant Business Owner only
+* Supports at least four platforms entering the same KPI independently (e.g. NPS)
+* System does not auto-aggregate platform-specific externally reported KPIs unless explicitly configured
+* KPI lines requiring a methodology split (e.g. line 98) are stored as two separate entries with distinct methodology labels
+* Business Owner can see the definition and reporting methodology before submitting
+________________
+
+
+US-083: Enter Both Quantitative and Qualitative KPIs
+* As a Business Owner
+* I want to enter both numeric and free-text qualitative ESG KPIs in the same submission workflow
+* So that all required KPI types are captured in one place without needing separate processes
+Acceptance Criteria:
+* System supports text/narrative input fields for qualitative KPIs
+* Qualitative KPIs clearly distinguished from quantitative ones in entry form and exports
+* Qualitative KPIs not present in previous spreadsheets are added to the definitions source and visible to the user
+* No mandatory numeric format imposed on qualitative fields
+US-092: Distinguish Group-Level vs. Platform-Level KPI Reporting
+·           As an ESG Team Member
+·           I want each KPI to be tagged as reported at group level, platform level, or both
+·           So that the system correctly routes data entry to the right users and aggregates results appropriately
+Acceptance Criteria:
+·           Each KPI definition includes a "Reporting Level" field: Group / Platform / Both
+·           Group-level KPIs entered centrally by ESG Team Member
+·           Platform-level KPIs entered by the relevant Business Owner(s)
+·           KPIs tagged as "Both" support both platform entry and group aggregation
+·           Export view respects reporting level — platform-level KPIs shown by platform, not collapsed to a single group figure unless explicitly configured
+·           Cleopatra to confirm and update reporting level for all KPIs in the definitions source
+US-098: Report ESG Data at Arrow Global Group Level for External Reporting
+·           As an ESG Team Member
+·           I want external ESG reports and disclosures to display data consolidated at the Arrow Global Group level only
+·           So that external stakeholders, regulators, and investors see a single group-level figure as required
+Acceptance Criteria:
+·           External report view consolidates all subsidiaries into a single Arrow Global Group total
+·           No subsidiary or platform breakdowns visible in external disclosure output
+·           Specific externally disclosed platform-level metrics (e.g. UK energy consumption, NPS by platform) shown as defined exceptions, not as a full platform breakdown
+·           External export matches figures in Disclosure tabs (links to US-061 to US-063)
+·           Clear toggle or separate view to switch between internal (subsidiary) and external (group) views
+US-063: View Emissions Intensity — tCO2e per £m Revenue for Disclosure
+·           As an ESG User
+·           I want to see the tonnes of CO2e per unit of revenue (£m) for CRY vs. LRY in the disclosure view
+·           So that I can report financial emissions intensity to demonstrate decoupling of emissions from business growth
+Acceptance Criteria:
+·           Calculates tCO2e per £m revenue for CRY and LRY
+·           Revenue figure sourced from Finance team and documented for audit
+·           Displays absolute and % change year-on-year
+·           Applies to total emissions (Scope 1 + 2 + 3)
+·           Revenue denominator is traceable and version-controlled
+US-065: View kWh per Employee Intensity Metric for Disclosure
+·           As an ESG User
+·           I want to see energy consumption per employee (kWh per employee) for CRY vs. LRY in the disclosure view
+·           So that I can report energy intensity normalised by headcount alongside emissions intensity
+Acceptance Criteria:
+·           Uses average number of employees for the reporting year as denominator (consistent with US-062)
+·           Shows CRY and LRY values with absolute and % change
+·           Denominator is the same employee count used across all intensity metrics for consistency
+·           Clearly flags if estimated

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ImportRecord__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>The import record this water activity was generated from</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The import record this water activity was generated from</inlineHelpText>
+    <label>Import Record</label>
+    <referenceTo>ImportRecord__c</referenceTo>
+    <relationshipLabel>Water Activity Records</relationshipLabel>
+    <relationshipName>WaterActivityRecords</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

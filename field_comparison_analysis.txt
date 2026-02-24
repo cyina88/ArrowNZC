@@ -1,0 +1,5817 @@
+====================================================================================================
+NET ZERO CLOUD OBJECT FIELD COMPARISON ANALYSIS
+====================================================================================================
+
+Generated: 2026-02-02 09:17:52.521874
+
+This analysis compares NZC object field definitions (fullName and type)
+against Arrow HR Related Data metrics (Metric, Unit, Data).
+
+====================================================================================================
+OBJECT: ClimateChgEmssnFincSummary
+====================================================================================================
+
+NZC Metadata Fields Found: 46
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Climate Change Emissions and Financial Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - SubsidiaryAccountId (reference) - Account ID
+  - Description (textarea) - Description
+  - Gov3PctRemunLnkClimateCsdn (percent) - GOV-3 Percentage of Remuneration Linked to Climate Considerations
+  - E1Sbm3DateResilienceAnlys (date) - E1 SBM-3 Resilience Analysis Date
+  - E1OpExpenseClimateTrnstPlan (double) - Operating Expenses (OpEx) for Climate Transition Plan
+  - E1CptlExpClimateTrnstPlan (double) - E1 Capital Expenditure (CapEx) for Climate Transition Plan
+  - E1CptlExpCoalRelatedActivities (double) - E1 Capital Expenditure (CapEx) for Coal-Related Activities
+  - E1CptlExpOilRelatedActivities (double) - E1 Capital Expenditure (CapEx) for Oil-Related Activities
+  - E1CptlExpGasRelatedActivities (double) - E1 Capital Expenditure (CapEx) for Gas-Related Activities
+  - E1NetRevHighClimateImpcSctr (double) - E1 Net Revenue from High Climate Impact Sectors
+  - E1NetRevNonHighClimateimpcSctr (double) - E1 Net Revenue Non-High Climate Impact Sectors
+  - E1NetRevenue (double) - E1 Net Revenue
+  - E1NetRevenueCalcGhgIntensity (double) - E1 Net Revenue to Calculate GHG Intensity
+  - E1NetRevOthrCalcGhgIntensity (double) - E1 Net Revenue Other Than to Calculate GHG Intensity
+  - E1DateAdoptionTransitionPlan (date) - E1 Transition Plan Adoption Date
+  - E1FuelCnsmpRenewableSrcBiomass (double) - E1 Fuel Consumption for Renewable Sources (MWh)
+  - E1CnsmpSelfGenNonFuelEnrgy (double) - E1 Self-Generated Non-Fuel Renewable Energy Consumption (MWh)
+  - E1TotEnrgyCnsmpHighImpcSctr (double) - E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+  - E1PctScp1GhgEmssnRegltTrdSchm (percent) - E1 Percentage of Scope 1 GHG Emissions from Regulated Emissions Trading Schemes
+  - E1BiogenicCo2EmssnScp1GhgEmssn (double) - E1 Biogenic CO2 Emissions from Combustion or Biodegradation of Biomass Excluded from Scope 1 GHG Emissions
+  - E1PctCntrInstrScope2GhgEmssn (percent) - E1 Percentage of Contractual Instruments to Calculate Scope 2 GHG Emissions
+  - E1PctMktBsdScp2GhgEmssnElectr (percent) - E1 Percentage of Market-Based Scope 2 GHG Emissions Linked to Purchased Electricity Bundled with Instruments
+  - E1PctCntrEnrgyGnrnScp2Emssn (percent) - E1 Percentage of Contractual Instruments Used for Sale and Purchase of Energy Bundled with Attributes About Energy Generation in Relation to Scope 2 GHG Emissions
+  - E1PctCntrPurchEnrgyScp2Emssn (percent) - E1 Percentage of Contractual Instruments Used for Sale and Purchase of Unbundled Energy Attribute Claims in Relation to Scope 2 GHG Emissions
+  - E1BgnCo2EmssnBiomassNotScp2Ghg (double) - E1 Biogenic CO2 Emissions from Combustion or Biodegradation of Biomass Excluded from Scope 2 GHG Emissions
+  - E1PctGhgScp3CalcPrimaryData (percent) - E1 Percentage of Scope 3 GHG Emissions Calculated Using Primary Data
+  - E1BgnEmssnCo2BiomassNotScp3Ghg (double) - E1 Biogenic CO2 Emissions from Combustion or Biodegradation of Biomass that Occur in Value Chain Excluded from Scope 3 GHG Emissions
+  - E1PctCrbnCrProjEuropeanUnion (percent) - E1 Percentage of Carbon Credits Issued from Projects in European Union
+  - E1PctCrbnCrQualCoresAdjustment (percent) - E1 Percentage of Carbon Credits That Qualifies as Corresponding Adjustment
+  - E1DateCrbnCrValChnPlnCanceled (date) - E1 Date When Carbon Credits Outside Value Chain Are Planned to be Canceled
+  - E1CrbnPriceMetricTonneGhgEmssn (double) - E1 Carbon Price Applied for Each Metric Tonne of GHG Emissions
+  - E1PctScp1GhgEmssnIntrCrbnPrc (percent) - E1 Percentage of Gross Scope 1 GHG Emissions Covered by Internal Carbon Pricing Scheme
+  - E1PctScp2GhgEmssnIntrCrbnPrc (percent) - E1 Percentage of Gross Scope 2 GHG Emissions Covered by Internal Carbon Pricing Scheme
+  - E1PctScp3GhgEmssnIntrCrbnPrc (percent) - E1 Percentage of Gross Scope 3 GHG Emissions Covered by Internal Carbon Pricing Scheme
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 13
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: E1NetRevenue (double)
+       Label: E1 Net Revenue
+       Match Confidence: 33%
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: E1TotEnrgyCnsmpHighImpcSctr (double)
+       Label: E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+       Match Confidence: 29%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: E1TotEnrgyCnsmpHighImpcSctr (double)
+       Label: E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+       Match Confidence: 29%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: E1TotEnrgyCnsmpHighImpcSctr (double)
+       Label: E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+       Match Confidence: 29%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: E1TotEnrgyCnsmpHighImpcSctr (double)
+       Label: E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+       Match Confidence: 29%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: E1TotEnrgyCnsmpHighImpcSctr (double)
+       Label: E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+       Match Confidence: 29%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: E1TotEnrgyCnsmpHighImpcSctr (double)
+       Label: E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+       Match Confidence: 29%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: E1TotEnrgyCnsmpHighImpcSctr (double)
+       Label: E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+       Match Confidence: 29%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: E1TotEnrgyCnsmpHighImpcSctr (double)
+       Label: E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+       Match Confidence: 29%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: E1TotEnrgyCnsmpHighImpcSctr (double)
+       Label: E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+       Match Confidence: 29%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: E1TotEnrgyCnsmpHighImpcSctr (double)
+       Label: E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+       Match Confidence: 29%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: E1TotEnrgyCnsmpHighImpcSctr (double)
+       Label: E1 Total Energy Consumption from High Climate Impact Sectors (MWh)
+       Match Confidence: 29%
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: E1OpExpenseClimateTrnstPlan (double)
+       Label: Operating Expenses (OpEx) for Climate Transition Plan
+       Match Confidence: 22%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 42
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR ClimateChgEmssnFincSummary: 46
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - E1BgnCo2EmssnBiomassNotScp2Ghg (double)
+  - E1BgnEmssnCo2BiomassNotScp3Ghg (double)
+  - E1BiogenicCo2EmssnScp1GhgEmssn (double)
+  - E1CnsmpSelfGenNonFuelEnrgy (double)
+  - E1CptlExpClimateTrnstPlan (double)
+  - E1CptlExpCoalRelatedActivities (double)
+  - E1CptlExpGasRelatedActivities (double)
+  - E1CptlExpOilRelatedActivities (double)
+  - E1CrbnPriceMetricTonneGhgEmssn (double)
+  - E1DateAdoptionTransitionPlan (date)
+  - E1DateCrbnCrValChnPlnCanceled (date)
+  - E1FuelCnsmpRenewableSrcBiomass (double)
+  - E1NetRevenue (double)
+  - E1NetRevenueCalcGhgIntensity (double)
+  - E1NetRevHighClimateImpcSctr (double)
+  - E1NetRevNonHighClimateimpcSctr (double)
+  - E1NetRevOthrCalcGhgIntensity (double)
+  - E1OpExpenseClimateTrnstPlan (double)
+  - E1PctCntrEnrgyGnrnScp2Emssn (percent)
+  - E1PctCntrInstrScope2GhgEmssn (percent)
+  - E1PctCntrPurchEnrgyScp2Emssn (percent)
+  - E1PctCrbnCrProjEuropeanUnion (percent)
+  - E1PctCrbnCrQualCoresAdjustment (percent)
+  - E1PctGhgScp3CalcPrimaryData (percent)
+  - E1PctMktBsdScp2GhgEmssnElectr (percent)
+  - E1PctScp1GhgEmssnIntrCrbnPrc (percent)
+  - E1PctScp1GhgEmssnRegltTrdSchm (percent)
+  - E1PctScp2GhgEmssnIntrCrbnPrc (percent)
+  - E1PctScp3GhgEmssnIntrCrbnPrc (percent)
+  - E1Sbm3DateResilienceAnlys (date)
+  - E1TotEnrgyCnsmpHighImpcSctr (double)
+  - Gov3PctRemunLnkClimateCsdn (percent)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Name (string)
+  - OwnerId (reference)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+
+====================================================================================================
+OBJECT: ClimateChgRiskOppSummary
+====================================================================================================
+
+NZC Metadata Fields Found: 45
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Climate Change Risk Opportunity Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - Description (textarea) - Description
+  - SubsidiaryAccountId (reference) - Account ID
+  - E1AstMtrlPhyRiskClimateChg (double) - E1 Number of Assets at Material Physical Risk Before Climate Change Adaptation Actions
+  - E1AstAcutMtrlPhyRiskClimateChg (double) - E1 Number of Assets at Acute Material Physical Risk Before Climate Change Adaptation Actions
+  - E1AstChrncMtrlPhyRiskClimate (double) - E1 Number of Assets at Chronic Material Physical Risk Before Climate Change Adaptation Actions
+  - E1PctAstMtrlRiskBefClimateChg (percent) - E1 Percentage of Assets at Material Physical Risk Before Climate Change Adaptation Actions
+  - E1PctAstMtrlPhyRiskClimateChg (percent) - E1 Percentage of Assets at Material Physical Risk Addressed by Climate Change Adaptation Actions
+  - E1NetRevBusActvMtrlPhyRisk (double) - E1 Net Revenue from Business Activities at Material Physical Risk
+  - E1PctNetRevBusActvMtrlPhyRisk (percent) - E1 Percentage of Net Revenue from Business Activities at Material Physical Risk
+  - E1AstMtrlTrnstRiskBefMitgAct (double) - E1 Number of Assets at Material Transition Risk Before Climate Mitigation Actions
+  - E1PctAstMtrlTrnstRiskBefMitg (percent) - E1 Percentage of Assets at Material Transition Risk Before Climate Mitigation Actions
+  - E1PctAstMtrlTrnstRiskAddrMitg (percent) - E1 Percentage of Assets at Material Transition Risk Addressed by Climate Change Mitigation Actions
+  - E1CarrValRealEstAstEnrgyEfcy (double) - E1 Total Amount of Real Estate Assets by Energy Efficiency Classes
+  - E1EstmtAmtPotStrandedAssets (double) - E1 Estimated Amount of Potentially Stranded Assets
+  - E1PctStrandedAstMtrlTranstRisk (percent) - E1 Percentage of Potentially Stranded Assets at Material Transition Risk
+  - E1TotalAmountRealEstateAssets (double) - E1 Total Carrying Amount of Real Estate Assets with Internal Energy Consumption Estimates
+  - E1LiabMtrlTrnstRisksFinclStmt (double) - E1 Material Transition Risk Liabilities Recognized in Financial Statements
+  - E1NbrScp1GhgEmssnTrdSchemes (double) - E1 Number of Scope 1 GHG Emissions Allowances Within Regulated Emission Trading Schemes
+  - E1NbrEmssnAllowRptPeriod (double) - E1 Number of Emissions Allowances Stored at Beginning of Reporting Period
+  - E1PotFtrLiabCrbnCrCancFuture (double) - E1 Future Liabilities from Planned Carbon Credit Cancellations
+  - E1GhgEmissionCostRate (double) - E1 GHG Emissions Cost Rate
+  - E1NetRevBusActvMtrlTranstRisk (double) - E1 Net Revenue from Business Activities at Material Transition Risk
+  - E1NetRevCoalRelatedActivities (double) - E1 Net Revenue from Customers Operating in Coal-Related Activities
+  - E1NetRevOilRelatedActivities (double) - E1 Net Revenue from Customers Operating in Oil-Related Activities
+  - E1NetRevGasRelatedActivities (double) - E1 Net Revenue from Customers Operating in Gas-Related Activities
+  - E1PctNetRevCoalRelatedActv (percent) - E1 Percentage of Net Revenue from Customers Operating in Coal-Related Activities
+  - E1PctNetRevOilRelatedActv (percent) - E1 Percentage of Net Revenue from Customers Operating in Oil-Related Activities
+  - E1PctNetRevGasRelatedActv (percent) - E1 Percentage of Net Revenue from Customers Operating in Gas-Related Activities
+  - E1PctNetRevBusMtrlTranstRisk (percent) - E1 Percentage of Net Revenue from Business Activities at Material Transition Risk
+  - E1ExpcCostSavClimateChgMitg (double) - E1 Expected Cost Savings from Climate Change Mitigation Actions
+  - E1ExpcCostSavClimateChgAdpt (double) - E1 Expected Cost Savings from Climate Change Adaptation Actions
+  - E1PotMktSizeLowCarbonProducts (double) - E1 Potential Market Size of Low-Carbon Products and Services or Adaptation Solutions that Company Uses
+  - E1ExpcChgNetRevLowCarbonPrdct (double) - E1 Expected Changes to Net Revenue from Low-Carbon Products and Services or Adaptation Solutions
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 15
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 41%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 41%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 41%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 41%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 41%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 41%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 41%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 41%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 41%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 41%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 41%
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: E1EstmtAmtPotStrandedAssets (double)
+       Label: E1 Estimated Amount of Potentially Stranded Assets
+       Match Confidence: 35%
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+    → Matches NZC Field: E1NetRevCoalRelatedActivities (double)
+       Label: E1 Net Revenue from Customers Operating in Coal-Related Activities
+       Match Confidence: 35%
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+    → Matches NZC Field: E1NbrEmssnAllowRptPeriod (double)
+       Label: E1 Number of Emissions Allowances Stored at Beginning of Reporting Period
+       Match Confidence: 25%
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: E1GhgEmissionCostRate (double)
+       Label: E1 GHG Emissions Cost Rate
+       Match Confidence: 22%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 40
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR ClimateChgRiskOppSummary: 45
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - E1AstAcutMtrlPhyRiskClimateChg (double)
+  - E1AstChrncMtrlPhyRiskClimate (double)
+  - E1AstMtrlPhyRiskClimateChg (double)
+  - E1AstMtrlTrnstRiskBefMitgAct (double)
+  - E1CarrValRealEstAstEnrgyEfcy (double)
+  - E1EstmtAmtPotStrandedAssets (double)
+  - E1ExpcChgNetRevLowCarbonPrdct (double)
+  - E1ExpcCostSavClimateChgAdpt (double)
+  - E1ExpcCostSavClimateChgMitg (double)
+  - E1GhgEmissionCostRate (double)
+  - E1LiabMtrlTrnstRisksFinclStmt (double)
+  - E1NbrEmssnAllowRptPeriod (double)
+  - E1NbrScp1GhgEmssnTrdSchemes (double)
+  - E1NetRevBusActvMtrlPhyRisk (double)
+  - E1NetRevBusActvMtrlTranstRisk (double)
+  - E1NetRevCoalRelatedActivities (double)
+  - E1NetRevGasRelatedActivities (double)
+  - E1NetRevOilRelatedActivities (double)
+  - E1PctAstMtrlPhyRiskClimateChg (percent)
+  - E1PctAstMtrlRiskBefClimateChg (percent)
+  - E1PctAstMtrlTrnstRiskAddrMitg (percent)
+  - E1PctAstMtrlTrnstRiskBefMitg (percent)
+  - E1PctNetRevBusActvMtrlPhyRisk (percent)
+  - E1PctNetRevBusMtrlTranstRisk (percent)
+  - E1PctNetRevCoalRelatedActv (percent)
+  - E1PctNetRevGasRelatedActv (percent)
+  - E1PctNetRevOilRelatedActv (percent)
+  - E1PctStrandedAstMtrlTranstRisk (percent)
+  - E1PotFtrLiabCrbnCrCancFuture (double)
+  - E1PotMktSizeLowCarbonProducts (double)
+  - E1TotalAmountRealEstateAssets (double)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Name (string)
+  - OwnerId (reference)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+
+====================================================================================================
+OBJECT: PltnImpactRiskOppSummary
+====================================================================================================
+
+NZC Metadata Fields Found: 41
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Pollution Impact Risk Opportunity Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - SubsidiaryAccountId (reference) - Account ID
+  - Description (textarea) - Description
+  - E2EmissionsAirPollutant (double) - E2 Emissions To Air by Pollutant (tCO2e)
+  - E2EmissionsWaterPollutant (double) - E2 Emissions To Water by Pollutant (tCO2e)
+  - E2EmissionsSoilPollutant (double) - E2 Emissions To Soil by Pollutant (tCO2e)
+  - E2PctEmssnPolutWtrAreaWtrRisk (percent) - E2 Percentage of Total Emissions of Pollutants To Water in Areas at Water Risk
+  - E2PctEmssnPolutWtrAreaWtrStrss (percent) - E2 Percentage of Total Emissions of Pollutants To Water in Areas of High-Water Stress
+  - E2PctEmssnPolutSoilWtrRisk (percent) - E2 Percentage of Total Emissions of Pollutants To Soil in Areas at Water Risk
+  - E2PctEmssnPolutSoilWtrStrss (percent) - E2 Percentage of Total Emissions of Pollutants To Soil in Areas of High-Water Stress
+  - E2AmountSbstncCncrnHazardCls (double) - E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured Broken Down by Main Hazard Classes of Substances of Concern
+  - E2AmountSbstncCncrnProcured (double) - E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+  - E2AmtSbstncCncrnEmssnPrdct (double) - E2 Total Amount of Substances of Concern That Leave Facilities as Emissions, Products, or Part of Products or Services
+  - E2AmtSbstncCncrnEmssnHazardCls (double) - E2 Amount of Substances of Concern that Leave Facilities as Emissions by Main Hazard Classes of Substances of Concern
+  - E2AmtSbstncCncrnPrdctHazardCls (double) - E2 Amount of Substances of Concern That Leave Facilities as Products by Main Hazard Classes of Substances of Concern
+  - E2AmtSbstncCncrnPartPrdctHzrd (double) - E2 Amount of Substances of Concern That Leave Facilities as Part of Products by Main Hazard Classes of Substances of Concern
+  - E2AmtSbstncCncrnSrvcsHazardCls (double) - E2 Amount of Substances of Concern That Leave Facilities as Services by Main Hazard Classes of Substances of Concern
+  - E2TotSbstncHighCncrnGenHzrdCls (double) - E2 Total Amount of Substances of Very High Concern That Are Generated or Used During Production or Procured by Main Hazard Classes of Substances of Concern
+  - E2TotSbstncHighCncrnPrdctHzrd (double) - E2 Total Amount of Substances of Very High Concern That Leave Facilities as Emissions, Products, or Part of Products or Services by Main Hazard Classes of Substances of Concern
+  - E2AmtSbstncHighCncrnEmssnHzrd (double) - E2 Amount of Substances of Very High Concern That Leave Facilities as Emissions by Main Hazard Classes of Substances of Concern
+  - E2AmtSbstncHighCncrnPrdctHzrd (double) - E2 Amount of Substances of Very High Concern That Leave Facilities as Products by Main Hazard Classes of Substances of Concern
+  - E2AmtSbstncHighCncrnPartHzrd (double) - E2 Amount of Substances of Very High Concern That Leave Facilities as Part of Products by Main Hazard Classes of Substances of Concern
+  - E2AmtSbstncHighCncrnSrvcsHzrd (double) - E2 Amount of Substances of Very High Concern That Leave Facilities as Services by Main Hazard Classes of Substances of Concern
+  - E2AntcpFinclEffMaterialRisks (double) - E2 Anticipated Financial Effect of Material Risks and Opportunities Arising from Pollution-Related Impacts
+  - E2PctNetRevSrvcsSbstncCncrn (percent) - E2 Percentage of Net Revenue from Products and Services Containing Substances of Concern
+  - E2PctNetRevSvcSbstncHighCncrn (percent) - E2 Percentage of Net Revenue from Products and Services Containing Substances of Very High Concern
+  - E2OpExpIncidentsDeposits (double) - E2 Operating Expenditure (OpEx) Incurred in Conjunction with Major Incidents and Deposits (Pollution)
+  - E2CptlExpIncidentsDeposits (double) - E2 Capital Expenditure (CapEx) Incurred in Conjunction with Major Incidents and Deposits (Pollution)
+  - E2PrvsnEnvrPrtcRemediationCost (double) - E2 Provisions for Environmental Protection and Remediation Costs (Pollution)
+  - E3AntcpFinclEffMtrlRiskOppWtr (double) - E3 Anticipated Financial Effects of Material Risks and Opportunities Arising from Water and Marine Resources-Related Impacts
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 14
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: E2AmountSbstncCncrnProcured (double)
+       Label: E2 Total Amount of Substances of Concern Generated, Used During Production, or Procured
+       Match Confidence: 33%
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: E2OpExpIncidentsDeposits (double)
+       Label: E2 Operating Expenditure (OpEx) Incurred in Conjunction with Major Incidents and Deposits (Pollution)
+       Match Confidence: 22%
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+    → Matches NZC Field: E2OpExpIncidentsDeposits (double)
+       Label: E2 Operating Expenditure (OpEx) Incurred in Conjunction with Major Incidents and Deposits (Pollution)
+       Match Confidence: 15%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 41
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR PltnImpactRiskOppSummary: 41
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - E2AmountSbstncCncrnHazardCls (double)
+  - E2AmountSbstncCncrnProcured (double)
+  - E2AmtSbstncCncrnEmssnHazardCls (double)
+  - E2AmtSbstncCncrnEmssnPrdct (double)
+  - E2AmtSbstncCncrnPartPrdctHzrd (double)
+  - E2AmtSbstncCncrnPrdctHazardCls (double)
+  - E2AmtSbstncCncrnSrvcsHazardCls (double)
+  - E2AmtSbstncHighCncrnEmssnHzrd (double)
+  - E2AmtSbstncHighCncrnPartHzrd (double)
+  - E2AmtSbstncHighCncrnPrdctHzrd (double)
+  - E2AmtSbstncHighCncrnSrvcsHzrd (double)
+  - E2AntcpFinclEffMaterialRisks (double)
+  - E2CptlExpIncidentsDeposits (double)
+  - E2EmissionsAirPollutant (double)
+  - E2EmissionsSoilPollutant (double)
+  - E2EmissionsWaterPollutant (double)
+  - E2OpExpIncidentsDeposits (double)
+  - E2PctEmssnPolutSoilWtrRisk (percent)
+  - E2PctEmssnPolutSoilWtrStrss (percent)
+  - E2PctEmssnPolutWtrAreaWtrRisk (percent)
+  - E2PctEmssnPolutWtrAreaWtrStrss (percent)
+  - E2PctNetRevSrvcsSbstncCncrn (percent)
+  - E2PctNetRevSvcSbstncHighCncrn (percent)
+  - E2PrvsnEnvrPrtcRemediationCost (double)
+  - E2TotSbstncHighCncrnGenHzrdCls (double)
+  - E2TotSbstncHighCncrnPrdctHzrd (double)
+  - E3AntcpFinclEffMtrlRiskOppWtr (double)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Name (string)
+  - OwnerId (reference)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+
+====================================================================================================
+OBJECT: SustnMaterialUseSummary
+====================================================================================================
+
+NZC Metadata Fields Found: 21
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Sustainability Material Use Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - SubsidiaryAccountId (reference) - Account ID
+  - Description (textarea) - Description
+  - E5WtPrdctTechBiolMaterials (double) - E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+  - E5PctBiologicalMaterials (double) - E5 Percentage of Biological Materials and Biofuels Used for Non-Energy Purposes
+  - E5WtScndReusedRecycComponents (double) - E5 Absolute Weight of Secondary Reused or Recycled Components, Secondary Intermediary Products, and Secondary Materials Used to Manufacture the Company's Products and Services Including Packaging (Kg)
+  - E5PctWtScndReusedRecycCmpnt (double) - E5 Percentage of Secondary Reused or Recycled Components, Secondary Intermediary Products, and Secondary Materials
+  - E5RateRecyclableCntntProducts (double) - E5 Rate of Recyclable Content in Products
+  - E5RtRecyclableCntntPrdctPkg (double) - E5 Rate of Recyclable Content in Product Packaging
+  - E5AntcpFinclEffMaterialRisks (double) - E5 Anticipated Financial Effects of Material Risks and Opportunities from Resource Use and Circular Economy-Related Impacts
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 12
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: E5WtPrdctTechBiolMaterials (double)
+       Label: E5 Total Weight of Products and Technical and Biological Materials Used (in Kg)
+       Match Confidence: 33%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 43
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR SustnMaterialUseSummary: 21
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - E5AntcpFinclEffMaterialRisks (double)
+  - E5PctBiologicalMaterials (double)
+  - E5PctWtScndReusedRecycCmpnt (double)
+  - E5RateRecyclableCntntProducts (double)
+  - E5RtRecyclableCntntPrdctPkg (double)
+  - E5WtPrdctTechBiolMaterials (double)
+  - E5WtScndReusedRecycComponents (double)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Name (string)
+  - OwnerId (reference)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+
+====================================================================================================
+OBJECT: TaxDisclosureSummary
+====================================================================================================
+
+NZC Metadata Fields Found: 30
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Tax Disclosure Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - TaxJurisdiction (string) - Tax Jurisdiction
+  - DisclosedBy (string) - Disclosed By
+  - PrimaryActivity (textarea) - Primary Activity
+  - EmployeeCount (double) - Employee Count
+  - ThirdPartySalesRevenue (currency) - Third Party Sales Revenue
+  - IntraGroupTrxnRev (currency) - Intra-Group Transaction Revenue
+  - ProfitLossBeforeTax (currency) - Profit Loss Before Tax
+  - TangibleAssetValue (currency) - Tangible Asset Value
+  - IncomeTaxPaid (currency) - Income Tax Paid
+  - IncomeTaxAccrued (currency) - Income Tax Accrued
+  - EmployeeTotalIncome (currency) - Employee Total Income
+  - EmployeeTaxWithheld (currency) - Employee Tax Withheld
+  - CustomerTaxCollected (currency) - Customer Tax Collected
+  - IndustryTaxDue (currency) - Industry Tax Due
+  - UncertainTaxPositionVal (currency) - Uncertain Tax Position Value
+  - IntraCompanyDebt (currency) - Intra Company Debt
+  - Description (textarea) - Description
+  - SubsidiaryAccountId (reference) - Account ID
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 23
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 92%
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+    → Matches NZC Field: TaxJurisdiction (string)
+       Label: Tax Jurisdiction
+       Match Confidence: 60%
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+    → Matches NZC Field: EmployeeTaxWithheld (currency)
+       Label: Employee Tax Withheld
+       Match Confidence: 60%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: EmployeeTotalIncome (currency)
+       Label: Employee Total Income
+       Match Confidence: 57%
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+    → Matches NZC Field: EmployeeTaxWithheld (currency)
+       Label: Employee Tax Withheld
+       Match Confidence: 54%
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+    → Matches NZC Field: EmployeeTaxWithheld (currency)
+       Label: Employee Tax Withheld
+       Match Confidence: 54%
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 46%
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 46%
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 46%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: CustomerTaxCollected (currency)
+       Label: Customer Tax Collected
+       Match Confidence: 44%
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+    → Matches NZC Field: CustomerTaxCollected (currency)
+       Label: Customer Tax Collected
+       Match Confidence: 44%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 35%
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 33%
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 23%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 32
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR TaxDisclosureSummary: 30
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - CustomerTaxCollected (currency)
+  - Description (textarea)
+  - DisclosedBy (string)
+  - DisclsReportingPeriodId (reference)
+  - EmployeeCount (double)
+  - EmployeeTaxWithheld (currency)
+  - EmployeeTotalIncome (currency)
+  - Id (id)
+  - IncomeTaxAccrued (currency)
+  - IncomeTaxPaid (currency)
+  - IndustryTaxDue (currency)
+  - IntraCompanyDebt (currency)
+  - IntraGroupTrxnRev (currency)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Name (string)
+  - OwnerId (reference)
+  - PrimaryActivity (textarea)
+  - ProfitLossBeforeTax (currency)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+  - TangibleAssetValue (currency)
+  - TaxJurisdiction (string)
+  - ThirdPartySalesRevenue (currency)
+  - UncertainTaxPositionVal (currency)
+
+====================================================================================================
+OBJECT: AntiCorruptionInitSum
+====================================================================================================
+
+NZC Metadata Fields Found: 21
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Anti-Corruption Initiative Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - RecipientCategory (picklist) - Recipient Category
+  - InitiativeType (picklist) - Initiative Type
+  - EmployeeType (picklist) - Employee Type
+  - Country (picklist) - Country
+  - Region (picklist) - Region
+  - RecipientPercentage (percent) - Recipient Percentage
+  - RecipientCount (double) - Recipient Count
+  - Description (textarea) - Description
+  - SubsidiaryAccountId (reference) - Account ID
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 21
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 62%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 62%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 62%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 62%
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 60%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 55%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 55%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 55%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 55%
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 54%
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 54%
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 50%
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 46%
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 46%
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 46%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 45%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 41%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 41%
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+    → Matches NZC Field: RecipientCount (double)
+       Label: Recipient Count
+       Match Confidence: 37%
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 35%
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 33%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 34
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR AntiCorruptionInitSum: 21
+  - Country (picklist)
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - EmployeeType (picklist)
+  - Id (id)
+  - InitiativeType (picklist)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Name (string)
+  - OwnerId (reference)
+  - RecipientCategory (picklist)
+  - RecipientCount (double)
+  - RecipientPercentage (percent)
+  - Region (picklist)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+
+====================================================================================================
+OBJECT: BiodiversitySummary
+====================================================================================================
+
+NZC Metadata Fields Found: 24
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Biodiversity Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - Description (textarea) - Description
+  - E4DirIdirCostsBiodiversityOfst (double) - E4 Direct and Indirect Costs of Biodiversity Offsets
+  - E4NbrSiteOwnLsdMngPrtcAreas (double) - E4 Number of Sites Owned, Leased, or Managed In or Near Protected Areas That the Company is Negatively Affecting
+  - E4NbrSiteOwnLsdMngBiodiversity (double) - E4 Area of Sites Owned, Leased, or Managed In or Near Protected Areas or Key Biodiversity Areas That the Company is Negatively Affecting
+  - E4TotalUseLand (double) - E4 Total Use of Land
+  - E4TotalSealedArea (double) - E4 Total Sealed Area
+  - E4NatureOrientedAreaOnSite (double) - E4 Nature-Oriented Area on Site
+  - E4NatureOrientedAreaOffSite (double) - E4 Nature-Oriented Area Off Site
+  - E4NumberInvasiveAlienSpecies (double) - E4 Number of Invasive Alien Species
+  - E4AreaCvInvasiveAlienSpecies (double) - E4 Area Covered by Invasive Alien Species
+  - E4AntcpFinclEffMaterialRisks (double) - E4 Anticipated Financial Effects Due to Material Risks and Opportunities Arising from Biodiversity and Ecosystem-Related Impacts and Dependencies
+  - SubsidiaryAccountId (reference) - Account ID
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 12
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 62%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 62%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 62%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 62%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 55%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 55%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 55%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 55%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 45%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 41%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 41%
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: E4TotalUseLand (double)
+       Label: E4 Total Use of Land
+       Match Confidence: 35%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 43
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR BiodiversitySummary: 24
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - E4AntcpFinclEffMaterialRisks (double)
+  - E4AreaCvInvasiveAlienSpecies (double)
+  - E4DirIdirCostsBiodiversityOfst (double)
+  - E4NatureOrientedAreaOffSite (double)
+  - E4NatureOrientedAreaOnSite (double)
+  - E4NbrSiteOwnLsdMngBiodiversity (double)
+  - E4NbrSiteOwnLsdMngPrtcAreas (double)
+  - E4NumberInvasiveAlienSpecies (double)
+  - E4TotalSealedArea (double)
+  - E4TotalUseLand (double)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Name (string)
+  - OwnerId (reference)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+
+====================================================================================================
+OBJECT: DivrsEquityInclSum
+====================================================================================================
+
+NZC Metadata Fields Found: 25
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Diversity Equity Inclusion Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - DiversityCategory (picklist) - Diversity Category
+  - DiversityType (picklist) - Diversity Type
+  - EmployeeType (picklist) - Employee Type
+  - EmploymentType (picklist) - Employment Type
+  - AgeGroup (picklist) - Age Group
+  - Race (picklist) - Race
+  - Location (picklist) - Employee Location
+  - EmployeePercentage (percent) - Employee Percentage
+  - Description (textarea) - Description
+  - Gender (picklist) - Gender
+  - SubsidiaryAccountId (reference) - Account ID
+  - ManagementLevel (picklist) - Management Level
+  - EmployeeCount (double) - Employee Count
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 22
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 92%
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 60%
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 54%
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 54%
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+    → Matches NZC Field: DiversityCategory (picklist)
+       Label: Diversity Category
+       Match Confidence: 50%
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 46%
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 46%
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 46%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 35%
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 33%
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 23%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 33
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR DivrsEquityInclSum: 25
+  - AgeGroup (picklist)
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - DiversityCategory (picklist)
+  - DiversityType (picklist)
+  - EmployeeCount (double)
+  - EmployeePercentage (percent)
+  - EmployeeType (picklist)
+  - EmploymentType (picklist)
+  - Gender (picklist)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Location (picklist)
+  - ManagementLevel (picklist)
+  - Name (string)
+  - OwnerId (reference)
+  - Race (picklist)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+
+====================================================================================================
+OBJECT: EconomicPerformanceSum
+====================================================================================================
+
+NZC Metadata Fields Found: 20
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Economic Performance Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - PerformanceCategory (picklist) - Performance Category
+  - TotalAmount (currency) - Total Amount
+  - Description (textarea) - Description
+  - PerformanceType (picklist) - Performance Type
+  - Country (picklist) - Country
+  - Market (picklist) - Market
+  - Region (picklist) - Region
+  - SubsidiaryAccountId (reference) - Account ID
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 12
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 83%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 71%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 62%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 62%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 55%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 55%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 55%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 55%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 45%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 41%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 41%
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 35%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 43
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR EconomicPerformanceSum: 20
+  - Country (picklist)
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Market (picklist)
+  - Name (string)
+  - OwnerId (reference)
+  - PerformanceCategory (picklist)
+  - PerformanceType (picklist)
+  - Region (picklist)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+  - TotalAmount (currency)
+
+====================================================================================================
+OBJECT: EmpBenefitSummary
+====================================================================================================
+
+NZC Metadata Fields Found: 24
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Employment Benefit Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - EmploymentType (picklist) - Employment Type
+  - EmployeeBenefitType (picklist) - Benefit Type
+  - BenefitUsage (picklist) - Benefit Usage
+  - IsEmployeeEligible (boolean) - Employee Eligible
+  - EmployeeCount (double) - Employee Count
+  - PercentageCalcType (picklist) - Percentage Calculation Type
+  - EmployeePercentage (percent) - Employee Percentage
+  - Description (textarea) - Description
+  - PrimaryLocation (string) - Primary Location
+  - SubsidiaryAccountId (reference) - Account ID
+  - Gender (picklist) - Gender
+  - Country (picklist) - Country
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 21
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 92%
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+    → Matches NZC Field: EmployeeBenefitType (picklist)
+       Label: Benefit Type
+       Match Confidence: 60%
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+    → Matches NZC Field: EmployeeBenefitType (picklist)
+       Label: Benefit Type
+       Match Confidence: 54%
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+    → Matches NZC Field: EmployeeBenefitType (picklist)
+       Label: Benefit Type
+       Match Confidence: 54%
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+    → Matches NZC Field: EmployeeBenefitType (picklist)
+       Label: Benefit Type
+       Match Confidence: 46%
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+    → Matches NZC Field: EmployeeBenefitType (picklist)
+       Label: Benefit Type
+       Match Confidence: 46%
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+    → Matches NZC Field: EmployeeBenefitType (picklist)
+       Label: Benefit Type
+       Match Confidence: 46%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+    → Matches NZC Field: EmployeeBenefitType (picklist)
+       Label: Benefit Type
+       Match Confidence: 35%
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: EmployeeBenefitType (picklist)
+       Label: Benefit Type
+       Match Confidence: 33%
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 23%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 34
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR EmpBenefitSummary: 24
+  - BenefitUsage (picklist)
+  - Country (picklist)
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - EmployeeBenefitType (picklist)
+  - EmployeeCount (double)
+  - EmployeePercentage (percent)
+  - EmploymentType (picklist)
+  - Gender (picklist)
+  - Id (id)
+  - IsDeleted (boolean)
+  - IsEmployeeEligible (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Name (string)
+  - OwnerId (reference)
+  - PercentageCalcType (picklist)
+  - PrimaryLocation (string)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+
+====================================================================================================
+OBJECT: EmployeeDemographicSum
+====================================================================================================
+
+NZC Metadata Fields Found: 24
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Employee Demographic Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - ReportType (picklist) - Report Type
+  - EmploymentType (picklist) - Employment Type
+  - WorkType (picklist) - Work Type
+  - Gender (picklist) - Gender
+  - AgeGroup (picklist) - Age Group
+  - Region (picklist) - Region
+  - EmployeeCount (double) - Employee Count
+  - Percentage (percent) - Percentage
+  - Description (textarea) - Description
+  - SubsidiaryAccountId (reference) - Account ID
+  - Month (picklist) - Month
+  - Country (picklist) - Country
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 22
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 92%
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 46%
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 46%
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 46%
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 46%
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 46%
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 46%
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+    → Matches NZC Field: ReportType (picklist)
+       Label: Report Type
+       Match Confidence: 42%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 35%
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 33%
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 23%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 33
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR EmployeeDemographicSum: 24
+  - AgeGroup (picklist)
+  - Country (picklist)
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - EmployeeCount (double)
+  - EmploymentType (picklist)
+  - Gender (picklist)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Month (picklist)
+  - Name (string)
+  - OwnerId (reference)
+  - Percentage (percent)
+  - Region (picklist)
+  - ReportType (picklist)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+  - WorkType (picklist)
+
+====================================================================================================
+OBJECT: EmployeeDevelopmentSum
+====================================================================================================
+
+NZC Metadata Fields Found: 24
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Employee Development Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - ProgramCategory (picklist) - Program Category
+  - Gender (picklist) - Gender
+  - EmployeeType (picklist) - Employee Type
+  - EmployeeCount (double) - Employee Count
+  - AverageTrainingTime (double) - Average Training Time
+  - EmployeePercentage (percent) - Employee Percentage
+  - Description (textarea) - Description
+  - SubsidiaryAccountId (reference) - Account ID
+  - ManagementLevel (picklist) - Management Level
+  - BusinessFunction (picklist) - Business Function
+  - IsBusinessFunctionAtRisk (boolean) - Business Function at Risk
+  - PercentBusinessFunctionAtRisk (percent) - Percent of Business Functions at Risk
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 24
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 92%
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 60%
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 54%
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 54%
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 46%
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 46%
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 46%
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: AverageTrainingTime (double)
+       Label: Average Training Time
+       Match Confidence: 38%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 38%
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+    → Matches NZC Field: AverageTrainingTime (double)
+       Label: Average Training Time
+       Match Confidence: 36%
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+    → Matches NZC Field: AverageTrainingTime (double)
+       Label: Average Training Time
+       Match Confidence: 36%
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+    → Matches NZC Field: EmployeeType (picklist)
+       Label: Employee Type
+       Match Confidence: 35%
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+    → Matches NZC Field: AverageTrainingTime (double)
+       Label: Average Training Time
+       Match Confidence: 33%
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+    → Matches NZC Field: EmployeeCount (double)
+       Label: Employee Count
+       Match Confidence: 23%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 31
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR EmployeeDevelopmentSum: 24
+  - AverageTrainingTime (double)
+  - BusinessFunction (picklist)
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - EmployeeCount (double)
+  - EmployeePercentage (percent)
+  - EmployeeType (picklist)
+  - Gender (picklist)
+  - Id (id)
+  - IsBusinessFunctionAtRisk (boolean)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - ManagementLevel (picklist)
+  - Name (string)
+  - OwnerId (reference)
+  - PercentBusinessFunctionAtRisk (percent)
+  - ProgramCategory (picklist)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+
+====================================================================================================
+OBJECT: EmploymentCompensationSummary
+====================================================================================================
+
+NZC Metadata Fields Found: 24
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Employment Compensation Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - FacilityType (picklist) - Facility Type
+  - Region (picklist) - Region
+  - AverageHourlyWage (currency) - Average Hourly Wage
+  - MinimumWageEmployeePercent (percent) - Minimum Wage Employee Percent
+  - SubsidiaryAccountId (reference) - Account ID
+  - Description (textarea) - Description
+  - S1AdequateWagePercent (percent) - S1 Adequate Wage Percent
+  - S1AvgGrHrlyPayFmlEmp (currency) - S1 Average Gross Hourly Pay of Female Employees
+  - S1AvgGrHrlyPayMaleEmp (currency) - S1 Average Gross Hourly Pay of Male Employees
+  - S1AnnlTotRemunHpdIndv (currency) - S1 Annual Total Remuneration of the Highest Paid Individual
+  - S1MdnAnnlTotRemunEmp (currency) - S1 Median Annual Total Remuneration for All Employees
+  - Country (picklist) - Country
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 24
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+    → Matches NZC Field: MinimumWageEmployeePercent (percent)
+       Label: Minimum Wage Employee Percent
+       Match Confidence: 60%
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: S1MdnAnnlTotRemunEmp (currency)
+       Label: S1 Median Annual Total Remuneration for All Employees
+       Match Confidence: 55%
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+    → Matches NZC Field: MinimumWageEmployeePercent (percent)
+       Label: Minimum Wage Employee Percent
+       Match Confidence: 54%
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+    → Matches NZC Field: MinimumWageEmployeePercent (percent)
+       Label: Minimum Wage Employee Percent
+       Match Confidence: 54%
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: S1AvgGrHrlyPayMaleEmp (currency)
+       Label: S1 Average Gross Hourly Pay of Male Employees
+       Match Confidence: 50%
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+    → Matches NZC Field: MinimumWageEmployeePercent (percent)
+       Label: Minimum Wage Employee Percent
+       Match Confidence: 46%
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+    → Matches NZC Field: MinimumWageEmployeePercent (percent)
+       Label: Minimum Wage Employee Percent
+       Match Confidence: 46%
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+    → Matches NZC Field: MinimumWageEmployeePercent (percent)
+       Label: Minimum Wage Employee Percent
+       Match Confidence: 46%
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+    → Matches NZC Field: MinimumWageEmployeePercent (percent)
+       Label: Minimum Wage Employee Percent
+       Match Confidence: 35%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: S1AnnlTotRemunHpdIndv (currency)
+       Label: S1 Annual Total Remuneration of the Highest Paid Individual
+       Match Confidence: 33%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: S1AnnlTotRemunHpdIndv (currency)
+       Label: S1 Annual Total Remuneration of the Highest Paid Individual
+       Match Confidence: 33%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: S1AnnlTotRemunHpdIndv (currency)
+       Label: S1 Annual Total Remuneration of the Highest Paid Individual
+       Match Confidence: 33%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: S1AnnlTotRemunHpdIndv (currency)
+       Label: S1 Annual Total Remuneration of the Highest Paid Individual
+       Match Confidence: 33%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: S1AnnlTotRemunHpdIndv (currency)
+       Label: S1 Annual Total Remuneration of the Highest Paid Individual
+       Match Confidence: 33%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: S1AnnlTotRemunHpdIndv (currency)
+       Label: S1 Annual Total Remuneration of the Highest Paid Individual
+       Match Confidence: 33%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: S1AnnlTotRemunHpdIndv (currency)
+       Label: S1 Annual Total Remuneration of the Highest Paid Individual
+       Match Confidence: 33%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: S1AnnlTotRemunHpdIndv (currency)
+       Label: S1 Annual Total Remuneration of the Highest Paid Individual
+       Match Confidence: 33%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: S1AnnlTotRemunHpdIndv (currency)
+       Label: S1 Annual Total Remuneration of the Highest Paid Individual
+       Match Confidence: 33%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: S1AnnlTotRemunHpdIndv (currency)
+       Label: S1 Annual Total Remuneration of the Highest Paid Individual
+       Match Confidence: 33%
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: S1AnnlTotRemunHpdIndv (currency)
+       Label: S1 Annual Total Remuneration of the Highest Paid Individual
+       Match Confidence: 33%
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+    → Matches NZC Field: S1AvgGrHrlyPayFmlEmp (currency)
+       Label: S1 Average Gross Hourly Pay of Female Employees
+       Match Confidence: 15%
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+    → Matches NZC Field: S1AvgGrHrlyPayFmlEmp (currency)
+       Label: S1 Average Gross Hourly Pay of Female Employees
+       Match Confidence: 15%
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+    → Matches NZC Field: S1AvgGrHrlyPayFmlEmp (currency)
+       Label: S1 Average Gross Hourly Pay of Female Employees
+       Match Confidence: 15%
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+    → Matches NZC Field: S1AvgGrHrlyPayFmlEmp (currency)
+       Label: S1 Average Gross Hourly Pay of Female Employees
+       Match Confidence: 15%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 31
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR EmploymentCompensationSummary: 24
+  - AverageHourlyWage (currency)
+  - Country (picklist)
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - FacilityType (picklist)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - MinimumWageEmployeePercent (percent)
+  - Name (string)
+  - OwnerId (reference)
+  - Region (picklist)
+  - S1AdequateWagePercent (percent)
+  - S1AnnlTotRemunHpdIndv (currency)
+  - S1AvgGrHrlyPayFmlEmp (currency)
+  - S1AvgGrHrlyPayMaleEmp (currency)
+  - S1MdnAnnlTotRemunEmp (currency)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+
+====================================================================================================
+OBJECT: GovtFinancialAsstSum
+====================================================================================================
+
+NZC Metadata Fields Found: 17
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Government Financial Assistance Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - Type (picklist) - Type
+  - Country (picklist) - Country
+  - TotalAmount (currency) - Total Amount
+  - Description (textarea) - Description
+  - SubsidiaryAccountId (reference) - Account ID
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 12
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 83%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 71%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 62%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 62%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 55%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 55%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 55%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 55%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 45%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 41%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 41%
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: TotalAmount (currency)
+       Label: Total Amount
+       Match Confidence: 35%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 43
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR GovtFinancialAsstSum: 17
+  - Country (picklist)
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Name (string)
+  - OwnerId (reference)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+  - TotalAmount (currency)
+  - Type (picklist)
+
+====================================================================================================
+OBJECT: ManagedCareProgramPrfm
+====================================================================================================
+
+NZC Metadata Fields Found: 18
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Managed Care Program Performance ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - ProgramType (picklist) - Program Type
+  - AverageProgramRating (double) - Average Program Rating
+  - EnrolleeRetentionRate (percent) - Enrollee Retention Rate
+  - SubsidiaryAccountId (reference) - Account ID
+  - CareProgramId (reference) - Care Program ID
+  - Description (textarea) - Description
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 1
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: AverageProgramRating (double)
+       Label: Average Program Rating
+       Match Confidence: 16%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 54
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR ManagedCareProgramPrfm: 18
+  - AverageProgramRating (double)
+  - CareProgramId (reference)
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - EnrolleeRetentionRate (percent)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Name (string)
+  - OwnerId (reference)
+  - ProgramType (picklist)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+
+====================================================================================================
+OBJECT: OrgIncidentSummary
+====================================================================================================
+
+NZC Metadata Fields Found: 28
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Organization Incident Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclsReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - Category (picklist) - Category
+  - IncidentType (picklist) - Incident Type
+  - HazardType (picklist) - Hazard Type
+  - IsWorkRelated (boolean) - Work Related
+  - IncidentCount (double) - Incident Count
+  - PenaltyType (picklist) - Penalty Type
+  - FineAmount (currency) - Fine Amount
+  - CorrectiveActionType (picklist) - Corrective Action Type
+  - Description (textarea) - Description
+  - IncidentSubtype (picklist) - Incident Subtype
+  - HoursWorked (double) - Hours Worked
+  - SubsidiaryAccountId (reference) - Account ID
+  - MonetaryLoss (currency) - Monetary Loss
+  - WorkingHoursDay (int) - Working Hours in a Day
+  - WorkingDaysReportingPeriod (int) - Working Days in a Reporting Period
+  - LostHours (int) - Lost Hours
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 15
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+    → Matches NZC Field: FineAmount (currency)
+       Label: Fine Amount
+       Match Confidence: 83%
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+    → Matches NZC Field: IncidentCount (double)
+       Label: Incident Count
+       Match Confidence: 81%
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+    → Matches NZC Field: FineAmount (currency)
+       Label: Fine Amount
+       Match Confidence: 71%
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+    → Matches NZC Field: FineAmount (currency)
+       Label: Fine Amount
+       Match Confidence: 62%
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+    → Matches NZC Field: FineAmount (currency)
+       Label: Fine Amount
+       Match Confidence: 62%
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+    → Matches NZC Field: IncidentType (picklist)
+       Label: Incident Type
+       Match Confidence: 57%
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+    → Matches NZC Field: FineAmount (currency)
+       Label: Fine Amount
+       Match Confidence: 55%
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+    → Matches NZC Field: FineAmount (currency)
+       Label: Fine Amount
+       Match Confidence: 55%
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+    → Matches NZC Field: FineAmount (currency)
+       Label: Fine Amount
+       Match Confidence: 55%
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+    → Matches NZC Field: FineAmount (currency)
+       Label: Fine Amount
+       Match Confidence: 55%
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+    → Matches NZC Field: IncidentCount (double)
+       Label: Incident Count
+       Match Confidence: 50%
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+    → Matches NZC Field: WorkingDaysReportingPeriod (int)
+       Label: Working Days in a Reporting Period
+       Match Confidence: 42%
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+    → Matches NZC Field: IncidentCount (double)
+       Label: Incident Count
+       Match Confidence: 41%
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+    → Matches NZC Field: IncidentCount (double)
+       Label: Incident Count
+       Match Confidence: 41%
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+    → Matches NZC Field: IncidentCount (double)
+       Label: Incident Count
+       Match Confidence: 27%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 40
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR OrgIncidentSummary: 28
+  - Category (picklist)
+  - CorrectiveActionType (picklist)
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclsReportingPeriodId (reference)
+  - FineAmount (currency)
+  - HazardType (picklist)
+  - HoursWorked (double)
+  - Id (id)
+  - IncidentCount (double)
+  - IncidentSubtype (picklist)
+  - IncidentType (picklist)
+  - IsDeleted (boolean)
+  - IsWorkRelated (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - LostHours (int)
+  - MonetaryLoss (currency)
+  - Name (string)
+  - OwnerId (reference)
+  - PenaltyType (picklist)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)
+  - WorkingDaysReportingPeriod (int)
+  - WorkingHoursDay (int)
+
+====================================================================================================
+OBJECT: OrgPaymentPracSummary
+====================================================================================================
+
+NZC Metadata Fields Found: 18
+
+NZC Field Definitions (fullName, type):
+----------------------------------------------------------------------------------------------------
+  - Id (id) - Organization Payment Practice Summary ID
+  - OwnerId (reference) - Owner ID
+  - IsDeleted (boolean) - Deleted
+  - Name (string) - Name
+  - CreatedDate (datetime) - Created Date
+  - CreatedById (reference) - Created By ID
+  - LastModifiedDate (datetime) - Last Modified Date
+  - LastModifiedById (reference) - Last Modified By ID
+  - SystemModstamp (datetime) - System Modstamp
+  - LastViewedDate (datetime) - Last Viewed Date
+  - LastReferencedDate (datetime) - Last Referenced Date
+  - DisclosureReportingPeriodId (reference) - Disclosure Reporting Period ID
+  - Description (textarea) - Description
+  - SubsidiaryAccountId (reference) - Account ID
+  - Country (picklist) - Country
+  - G1PaymentTimeline (picklist) - G1 Payment Timeline
+  - G1AvgNumberDaysPayInvoice (double) - G1 Average Number of Days to Pay Invoice
+  - G1PercentageInvoices (double) - G1 Percentage of Invoices
+
+Arrow HR Related Data Available: 55 total metrics
+(All Arrow HR metrics shown below for comparison)
+
+----------------------------------------------------------------------------------------------------
+FIELD COMPARISON ANALYSIS:
+----------------------------------------------------------------------------------------------------
+
+✓ MATCHING FIELDS/METRICS: 2
+
+  Metric: Whistleblowing cases reported vs. Whistleblowing report upheld/prosecuted
+    Unit: # %
+    Data: 0
+    → Matches NZC Field: DisclosureReportingPeriodId (reference)
+       Label: Disclosure Reporting Period ID
+       Match Confidence: 42%
+
+  Metric: Average training expense per employee
+    Unit: 
+    Data: £527.79
+    → Matches NZC Field: G1AvgNumberDaysPayInvoice (double)
+       Label: G1 Average Number of Days to Pay Invoice
+       Match Confidence: 16%
+
+✗ POTENTIALLY MISSING FIELDS (in Arrow HR but not matching NZC): 53
+
+  Metric: Number of cases of confirmed financial crime & corruption
+    Unit: #
+    Data: 0
+
+  Metric: Tax paid £000
+    Unit: #
+    Data: 0
+
+  Metric: Total number of employees (physical headcount)
+    Unit: #
+    Data: 2379
+
+  Metric: Total FTE
+    Unit: FTEs
+    Data: 2341
+
+  Metric: Total FTE Males
+    Unit: FTEs
+    Data: 1145
+
+  Metric: Total FTE Females
+    Unit: FTEs
+    Data: 1196
+
+  Metric: Total organic net new hires
+    Unit: #
+    Data: 200
+
+  Metric: Number of employees onboarded via new acquisition
+    Unit: #
+    Data: 14
+
+  Metric: Net change in FTEs due to Mergers & Acquisitions
+    Unit: FTEs
+    Data: 0
+
+  Metric: Total net new hires
+    Unit: #
+    Data: 0
+
+  Metric: Total number of work-related injuries
+    Unit: 
+    Data: 0
+
+  Metric: Does this injuries number include commuting incidents?
+    Unit: 
+    Data: 0
+
+  Metric: Number of Lost Time Accidents (cases)
+    Unit: #
+    Data: 0
+
+  Metric: Days lost due to accidents
+    Unit: days/%
+    Data: 0
+
+  Metric: Health & Safety Policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Number of major incidents
+    Unit: #
+    Data: 0
+
+  Metric: Absenteeism rate (no of days)
+    Unit: #
+    Data: 1558
+
+  Metric: Absenteeism % of days vs headcount
+    Unit: %
+    Data: 0.0312
+
+  Metric: Employee Net Promoter Score
+    Unit: #
+    Data: 7.5
+
+  Metric: Employee engagement survey participation rate
+    Unit: %
+    Data: 0.81
+
+  Metric: Employee turnover rate (voluntary and involuntary)
+    Unit: %
+    Data: 0.063
+
+  Metric: Voluntary staff turnover
+    Unit: %
+    Data: 0.045
+
+  Metric: Involuntary staff turnover
+    Unit: %
+    Data: 0.019
+
+  Metric: Diversity and Inclusivity policy (+date of last update)
+    Unit: yes/no
+    Data: 1
+
+  Metric: Females employed
+    Unit: %
+    Data: 0.52
+
+  Metric: Females on the Main Board
+    Unit: # out of #
+    Data: 0 of 4
+
+  Metric: Females on Excom
+    Unit: 
+    Data: 4 of 17
+
+  Metric: Females on Senior Leadership Team
+    Unit: # out of #
+    Data: 187/475
+
+  Metric: Development & Succession Plans in place for all Excom and Business Critical Roles
+    Unit: yes/no
+    Data: 1
+
+  Metric: Employee code of conduct Policy (+date of last update)
+    Unit: yes/no & date of most recent update
+    Data: 1
+
+  Metric: Total beneficiaries of JAE programme
+    Unit: #
+    Data: 2234
+
+  Metric: Number of Arrow volunteers (JAE)
+    Unit: #
+    Data: 39
+
+  Metric: Total number of Arrow volunteers
+    Unit: #
+    Data: 30
+
+  Metric: Amount & % of revenue donated
+    Unit: # %
+    Data: 14490.27
+
+  Metric: % of the portfolio exposed to solutions addressing the SDGs
+    Unit: %
+    Data: 17% / 33%
+
+  Metric: Number of material ESG incidents
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC ACO
+    Unit: #
+    Data: 19 of 19
+
+  Metric: Number of deals with ESG consideration at IC ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of deals with ESG consideration at IC RE
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ACO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds ALO
+    Unit: #
+    Data: 0
+
+  Metric: Number of investments excluded on ESG grounds RE
+    Unit: #
+    Data: 0
+
+  Metric: PRI training completion %
+    Unit: %
+    Data: 0.93
+
+  Metric: Total number customers
+    Unit: #
+    Data: 74629
+
+  Metric: Customer Net Promoter Score
+    Unit: #
+    Data: 6.8
+
+  Metric: NPS / CSAT requested
+    Unit: #
+    Data: 1525
+
+  Metric: NPS / CSAT response rate
+    Unit: %
+    Data: 0.04
+
+  Metric: Total calls
+    Unit: #
+    Data: 24235
+
+  Metric: Reportable cyber security incidents
+    Unit: #
+    Data: 0
+
+  Metric: Reportable data breaches
+    Unit: #
+    Data: 0
+
+  Metric: Number of security / data protection policies out of date*
+    Unit: #
+    Data: 0
+
+  Metric: % of users that failed last phishing test *
+    Unit: %
+    Data: 3.2
+
+  Metric: % of AGG platforms pen tested in the last 12 months*
+    Unit: %
+    Data: 100
+
++ ALL NZC FIELDS FOR OrgPaymentPracSummary: 18
+  - Country (picklist)
+  - CreatedById (reference)
+  - CreatedDate (datetime)
+  - Description (textarea)
+  - DisclosureReportingPeriodId (reference)
+  - G1AvgNumberDaysPayInvoice (double)
+  - G1PaymentTimeline (picklist)
+  - G1PercentageInvoices (double)
+  - Id (id)
+  - IsDeleted (boolean)
+  - LastModifiedById (reference)
+  - LastModifiedDate (datetime)
+  - LastReferencedDate (datetime)
+  - LastViewedDate (datetime)
+  - Name (string)
+  - OwnerId (reference)
+  - SubsidiaryAccountId (reference)
+  - SystemModstamp (datetime)

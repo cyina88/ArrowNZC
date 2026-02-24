@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Quarterly KPI Summary</label>
+    <pluralLabel>Quarterly KPI Summaries</pluralLabel>
+    <nameField>
+        <displayFormat>QKPI-{00000}</displayFormat>
+        <label>Quarterly KPI Summary Name</label>
+        <type>AutoNumber</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <enableActivities>true</enableActivities>
+    <enableReports>true</enableReports>
+    <enableSearch>true</enableSearch>
+    <enableSharing>true</enableSharing>
+    <enableStreamingApi>true</enableStreamingApi>
+    <sharingModel>ControlledByParent</sharingModel>
+    
+    <!-- Master-Detail Relationship to Quarterly_Reporting_Period__c -->
+    <fields>
+        <fullName>Quarterly_Reporting_Period__c</fullName>
+        <label>Quarterly Reporting Period</label>
+        <trackTrending>false</trackTrending>
+        <type>MasterDetail</type>
+        <referenceTo>Quarterly_Reporting_Period__c</referenceTo>
+        <relationshipLabel>KPI Summaries</relationshipLabel>
+        <relationshipName>KPI_Summaries</relationshipName>
+        <reparentableMasterDetail>false</reparentableMasterDetail>
+    </fields>
+    
+    <!-- Account Lookup -->
+    <fields>
+        <fullName>Account__c</fullName>
+        <label>Account</label>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+        <referenceTo>Account</referenceTo>
+        <relationshipLabel>Quarterly KPI Summaries</relationshipLabel>
+        <relationshipName>Quarterly_KPI_Summaries</relationshipName>
+    </fields>
+    
+    <!-- Summary Type -->
+    <fields>
+        <fullName>Summary_Type__c</fullName>
+        <label>Summary Type</label>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Picklist</type>
+        <valueSet>
+            <restricted>true</restricted>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Environmental</fullName>
+                    <default>false</default>
+                    <label>Environmental</label>
+                </value>
+                <value>
+                    <fullName>Social</fullName>
+                    <default>false</default>
+                    <label>Social</label>
+                </value>
+                <value>
+                    <fullName>Governance</fullName>
+                    <default>false</default>
+                    <label>Governance</label>
+                </value>
+                <value>
+                    <fullName>Combined</fullName>
+                    <default>false</default>
+                    <label>Combined</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    
+    <!-- Sample Environmental KPI Fields (add more as needed) -->
+    <fields>
+        <fullName>Total_Scope1_Emissions_tCO2e__c</fullName>
+        <label>Total Scope 1 Emissions (tCO2e)</label>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>2</scale>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <unique>false</unique>
+    </fields>
+    
+    <fields>
+        <fullName>Total_Scope2_Emissions_tCO2e__c</fullName>
+        <label>Total Scope 2 Emissions (tCO2e)</label>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>2</scale>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <unique>false</unique>
+    </fields>
+    
+    <fields>
+        <fullName>Total_Scope3_Emissions_tCO2e__c</fullName>
+        <label>Total Scope 3 Emissions (tCO2e)</label>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>2</scale>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <unique>false</unique>
+    </fields>
+    
+    <!-- Sample Social KPI Fields -->
+    <fields>
+        <fullName>Total_Employee_Count__c</fullName>
+        <label>Total Employee Count</label>
+        <precision>10</precision>
+        <required>false</required>
+        <scale>0</scale>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <unique>false</unique>
+    </fields>
+    
+    <!-- Sample Governance KPI Fields -->
+    <fields>
+        <fullName>Total_Incidents__c</fullName>
+        <label>Total Incidents</label>
+        <precision>6</precision>
+        <required>false</required>
+        <scale>0</scale>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <unique>false</unique>
+    </fields>
+    
+    <!-- Direct Lookup Fields (Simplified Architecture - Replaces Junction Objects) -->
+    
+    <!-- Environmental Domain: Link to Carbon Footprint -->
+    <fields>
+        <fullName>Related_Carbon_Footprint__c</fullName>
+        <label>Related Carbon Footprint</label>
+        <description>Primary Carbon Footprint record for this quarter (Environmental domain)</description>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+        <referenceTo>StnryAssetCrbnFtprnt</referenceTo>
+        <relationshipLabel>Quarterly KPI Summaries</relationshipLabel>
+        <relationshipName>Quarterly_KPI_Summaries</relationshipName>
+    </fields>
+    
+    <!-- Social Domain: Link to Employee Development Summary -->
+    <fields>
+        <fullName>Related_Employee_Development__c</fullName>
+        <label>Related Employee Development</label>
+        <description>Primary Employee Development Summary record for this quarter (Social domain)</description>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+        <referenceTo>EmployeeDevelopmentSum</referenceTo>
+        <relationshipLabel>Quarterly KPI Summaries</relationshipLabel>
+        <relationshipName>Quarterly_KPI_Summaries</relationshipName>
+    </fields>
+    
+    <!-- Governance Domain: Link to Incident Summary -->
+    <fields>
+        <fullName>Related_Incident_Summary__c</fullName>
+        <label>Related Incident Summary</label>
+        <description>Primary Organization Incident Summary record for this quarter (Governance domain)</description>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+        <referenceTo>OrgIncidentSummary</referenceTo>
+        <relationshipLabel>Quarterly KPI Summaries</relationshipLabel>
+        <relationshipName>Quarterly_KPI_Summaries</relationshipName>
+    </fields>
+    
+    <!-- Governance Domain: Link to Document Clause (Qualitative Responses) -->
+    <fields>
+        <fullName>Related_Document_Clause__c</fullName>
+        <label>Related Document Clause</label>
+        <description>Primary Document Clause record for qualitative KPI responses (Governance domain)</description>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+        <referenceTo>DocumentClause</referenceTo>
+        <relationshipLabel>Quarterly KPI Summaries</relationshipLabel>
+        <relationshipName>Quarterly_KPI_Summaries</relationshipName>
+    </fields>
+    
+    <!-- Formula Fields: Pull Source Values from Linked Records -->
+    
+    <!-- Source Scope 1 Emissions (from Carbon Footprint) -->
+    <fields>
+        <fullName>Source_Scope1_Emissions__c</fullName>
+        <label>Source Scope 1 Emissions</label>
+        <description>Pulls Scope 1 emissions from linked Carbon Footprint record</description>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>2</scale>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <formula>Related_Carbon_Footprint__r.TotScope1EmissionsInTco2e</formula>
+        <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+        <unique>false</unique>
+    </fields>
+    
+    <!-- Source Employee Count (from Employee Development) -->
+    <fields>
+        <fullName>Source_Employee_Count__c</fullName>
+        <label>Source Employee Count</label>
+        <description>Pulls employee count from linked Employee Development Summary record</description>
+        <precision>10</precision>
+        <required>false</required>
+        <scale>0</scale>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <formula>Related_Employee_Development__r.EmployeeCount</formula>
+        <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+        <unique>false</unique>
+    </fields>
+    
+    <!-- Source Incident Count (from Incident Summary) -->
+    <fields>
+        <fullName>Source_Incident_Count__c</fullName>
+        <label>Source Incident Count</label>
+        <description>Pulls incident count from linked Organization Incident Summary record</description>
+        <precision>6</precision>
+        <required>false</required>
+        <scale>0</scale>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <formula>Related_Incident_Summary__r.IncidentCount</formula>
+        <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+        <unique>false</unique>
+    </fields>
+    
+    <!-- Cross-Domain KPI: Emissions per Employee -->
+    <fields>
+        <fullName>Emissions_Per_Employee__c</fullName>
+        <label>Emissions per Employee</label>
+        <description>Cross-domain KPI: Total Scope 1 Emissions / Employee Count</description>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>4</scale>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <formula>IF(ISBLANK(Total_Employee_Count__c) || Total_Employee_Count__c = 0, NULL, Total_Scope1_Emissions_tCO2e__c / Total_Employee_Count__c)</formula>
+        <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+        <unique>false</unique>
+    </fields>
+    
+    <!-- Note: Additional 60 KPI fields can be added after initial deployment -->
+    <!-- See Complete_Customization_Inventory.md for full field list -->
+</CustomObject>

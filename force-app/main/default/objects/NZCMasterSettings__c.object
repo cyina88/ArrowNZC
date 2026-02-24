@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customSettingsType>List</customSettingsType>
+    <description>Used to house any configurations that occur in import management solution</description>
+    <enableFeeds>false</enableFeeds>
+    <fields>
+        <fullName>BatchProcessingSize__c</fullName>
+        <description>The size of records per batch to process</description>
+        <externalId>false</externalId>
+        <inlineHelpText>The size of records per batch to process</inlineHelpText>
+        <label>Batch Processing Size</label>
+        <precision>3</precision>
+        <required>true</required>
+        <scale>0</scale>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>DoLog__c</fullName>
+        <defaultValue>true</defaultValue>
+        <description>Do allow custom logging messages?</description>
+        <externalId>false</externalId>
+        <inlineHelpText>Do allow custom logging messages?</inlineHelpText>
+        <label>Logging Enabled</label>
+        <trackTrending>false</trackTrending>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>ShouldAutodeletechildrecords__c</fullName>
+        <defaultValue>true</defaultValue>
+        <description>when an import record is deleted should the child energy use records also be deleted?</description>
+        <externalId>false</externalId>
+        <inlineHelpText>when an import record is deleted should the child energy use records also be deleted?</inlineHelpText>
+        <label>Should Auto delete child records</label>
+        <trackTrending>false</trackTrending>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>ShouldDerateRecords__c</fullName>
+        <defaultValue>true</defaultValue>
+        <description>Should a record that spans multiple months be split into a record per month?</description>
+        <externalId>false</externalId>
+        <inlineHelpText>Should a record that spans multiple months be split into a record per month?</inlineHelpText>
+        <label>ShouldDerateRecords</label>
+        <trackTrending>false</trackTrending>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>ShouldTriggerOnInsert__c</fullName>
+        <defaultValue>true</defaultValue>
+        <description>Should import records calculate on insert?</description>
+        <externalId>false</externalId>
+        <inlineHelpText>Should import records calculate on insert?</inlineHelpText>
+        <label>ShouldTriggerOnInsert</label>
+        <trackTrending>false</trackTrending>
+        <type>Checkbox</type>
+    </fields>
+    <fields>
+        <fullName>ShouldTriggerOnUpdate__c</fullName>
+        <defaultValue>true</defaultValue>
+        <description>Should import records calculate on Update?</description>
+        <externalId>false</externalId>
+        <inlineHelpText>Should import records calculate on Update?</inlineHelpText>
+        <label>ShouldTriggerOnUpdate</label>
+        <trackTrending>false</trackTrending>
+        <type>Checkbox</type>
+    </fields>
+    <label>NZC Import management settings</label>
+    <visibility>Public</visibility>
+</CustomObject>

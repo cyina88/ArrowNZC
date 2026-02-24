@@ -1,0 +1,945 @@
+AnnualEmssnInventory,
+"Represents information about a company's total carbon emissions for a particular year in metric tonnes of CO2e (tCO2e). These emissions are the sum of all the emissions in scope 1, scope 2, and scope 3 greenhouse gas categories. This object is available in API version 54.0 and later.",
+Supported Calls,
+"describeLayout(), describeSObjects(), getDeleted(), getUpdated(), query(), retrieve(), search()",
+Fields,
+Field,Details
+AccountNameId,Type
+,reference
+,Properties
+,"Create, Filter, Group, Nillable, Sort, Update"
+,Description
+,"Name of the company, it's subsidiary, or it's business unit for which you are doing carbon accounting."
+,This field is a relationship field.
+,Relationship Name
+,AccountName
+,Relationship Type
+,Lookup
+,Refers To
+,Account
+AllocScope1And2Emssn,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 1 and scope 2 emissions allocated to the inventory of an account.
+,This field is a calculated field.
+AllocScope1EmissionsInTco2e,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 1 emissions allocated to the inventory of an account.
+AllocScope1EmssnOverride,Type
+,double
+,Properties
+,"Create, Filter, Nillable, Sort, Update"
+,Description
+,The emissions value entered to override the scope 1 emissions that are allocated to the inventory of an account.
+AllocScope2EmssnInTco2e,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 2 emissions allocated to the inventory of an account.
+AllocScope2EmssnOverride,Type
+,double
+,Properties
+,"Create, Filter, Nillable, Sort, Update"
+,Description
+,The emissions value entered to override the scope 2 emissions that are allocated to the inventory of an account.
+AllocScope2LocBasedEmssn,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 2 location-based emissions allocated to the inventory of an account.
+AllocScope2MktBasedEmssn,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 2 market-based emissions allocated to the inventory of an account.
+AllocScope3EmssnInTco2e,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 3 emissions allocated to the inventory of an account.
+AllocScope3EmssnOverride,Type
+,double
+,Properties
+,"Create, Filter, Nillable, Sort, Update"
+,Description
+,The emissions value entered to override the scope 3 emissions that are allocated to the inventory of an account.
+EmissionsAllocToFranchCatg,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions from child or partner companies that are allocated to GHG category 14 - Franchises category of the parent company account.
+EmissionsAllocToInvestCatg,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions from child or partner companies that are allocated to GHG Category 15 - Investments category of the parent company account.
+EnergyUsageCmclBldOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the energy used in commercial buildings.
+EnergyUsageCommercialBld,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The energy used in all the commercial buildings that are related to the carbon footprint record or the override value.
+EnergyUsageDataCenters,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The energy used in all the data centers that are related to the carbon footprint record or the override value.
+EnergyUsageDataCtrOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the energy used in data centers.
+FinalEmssnInTco2e,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,"The consolidated emissions of an account that includes allocated emissions of the related account, which could be a child or partner account."
+,This field is a calculated field.
+FinalScope1EmssnInTco2e,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,"The consolidated scope 1 emissions of an account that includes allocated scope 1 emissions of the related account, which could be a child or partner account."
+,This field is a calculated field.
+FinalScope2EmssnInTco2e,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,"The consolidated scope 2 emissions of an account that includes allocated scope 2 emissions of the related account, which could be a child or partner account."
+,This field is a calculated field.
+FinalScope3EmssnInTco2e,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,"The consolidated scope 3 emissions of an account that includes allocated scope 3 emissions of the related account, which could be a child or partner account."
+,This field is a calculated field.
+FnlScp1And2EmssnInTco2e,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,"The consolidated scope 1 and scope 2 emissions of an account that includes allocated scope 1 and scope 2 emissions of the related account, which could be a child or a partner account."
+,This field is a calculated field.
+IsLocked,Type
+,boolean
+,Properties
+,"Defaulted on create, Filter, Group, Sort"
+,Description
+,Indicates if the record is locked or not.
+,The default value is false.
+IsRecordLocked,Type
+,boolean
+,Properties
+,"Defaulted on create, Filter, Group, Sort"
+,Description
+,Indicates that the annual emissions inventory record and the associated carbon footprint records are locked for editing.
+,The default value is false.
+LastReferencedDate,Type
+,dateTime
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The timestamp for when the current user last viewed a record related to this record.
+LastViewedDate,Type
+,dateTime
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,"The timestamp for when the current user last viewed this record. If this value is null, this record might only have been referenced (LastReferencedDate) and not viewed."
+MayEdit,Type
+,boolean
+,Properties
+,"Defaulted on create, Filter, Group, Sort"
+,Description
+,Indicates if the record can be edited (true) or not (false).
+,The default value is false.
+Name,Type
+,string
+,Properties
+,"Filter, Group, idLookup, Sort"
+,Description
+,The name of the record.
+OwnerId,Type
+,reference
+,Properties
+,"Filter, Group, Sort"
+,Description
+,The ID of the user who owns this record.
+,This is a polymorphic relationship field.
+,Relationship Name
+,Owner
+,Relationship Type
+,Lookup
+,Refers To
+,"Group, User"
+RenewableEnergyUsagePctCmclBld,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of renewable energy used for the total electricity consumption of all the commercial buildings that are related to the carbon footprint record or the override value.
+RenewableEnergyUsagePctDataCtr,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of total renewable energy used for the total electricity consumption of all the data centers that are related to the carbon footprint record or the override value.
+RenewableEnrgyPctCmclBldOvride,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the commercial buildings renewable energy percentage.
+RenewableEnrgyPctDataCtrOvride,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the data centers renewable energy percentage.
+Scope1EmissionsDataCenters,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 1 emissions from data centers that’s calculated based on the data center emissions in the related carbon footprint record or the override value.
+Scope1EmissionsFleetVehicles,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 1 emissions from fleet vehicles that’s calculated based on the fleet vehicle emissions in the related carbon footprint record or the override value.
+Scope1EmissionsPrivateJets,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 1 emissions from private jets that’s calculated based on the private jet emissions in the related carbon footprint record or the override value.
+Scope1EmssnCmclBldOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the scope 1 emissions from commercial buildings.
+Scope1EmssnCommercialBuildings,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 1 emissions from commercial buildings that’s calculated based on the commercial building emissions in the related carbon footprint record or the override value.
+Scope1EmssnDataCentersOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the scope 1 emissions from data centers.
+Scope1EmssnPrivateJetsOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the scope 1 emissions from private jets.
+Scp1EmssnWstGenInTco2e,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 1 emissions from company's generated waste that’s calculated based on the waste related emissions in the related waste footprint record or the override value.
+Scp1EmssnWstGenOvrideInTco2e,Type
+,double
+,Properties
+,"Create, Filter, Nillable, Sort, Update"
+,Description
+,The value to override the scope 1 emissions from company's generated waste.
+Scope2EmissionsFleetVehicles,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 2 emissions from fleet vehicles that’s calculated based on the fleet vehicle emissions in the related carbon footprint record or the override value.
+Scope2EmissionsPrivateJets,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 2 emissions from private jets that’s calculated based on the private jets emissions in the related carbon footprint record or the override value.
+Scope2EmissionsType,Type
+,picklist
+,Properties
+,"Create, Defaulted on create, Filter, Group, Nillable, Restricted picklist, Sort, Update"
+,Description
+,Specifies the type of scope 2 emissions.
+,Possible values are:
+,LocationBased—Location-Based
+,MarketBased—Market-Based
+,The default value is LocationBased.
+Scope2LocBasedEmssnCmclBld,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 2 emissions from commercial buildings that’s calculated based on the location-based commercial buildings emissions in the related carbon footprint record or the override value.
+Scope2LocBasedEmssnDataCtr,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 2 emissions from data centers that’s calculated based on the location-based data center emissions in the related carbon footprint record or the override value.
+Scope2MarketBasedEmssnCmclBld,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 2 emissions from commercial buildings that’s calculated based on the market-based commercial building emissions in the related carbon footprint record or the override value.
+Scope2MarketBasedEmssnDataCtr,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The scope 2 emissions from data centers that’s calculated based on the market-based data center emissions in the related carbon footprint record or the override value.
+Scope3EmissionsBusinessTravel,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from business travel that is included in category 6 of the related carbon footprint record or the override values.
+Scope3EmissionsCapitalGoods,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from the production of capital goods that is included in category 2 of the related carbon footprint record or the override value.
+Scope3EmissionsDataCenters,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from all the data centers in the related carbon footprint record or the override value.
+Scope3EmissionsFleetVehicles,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from all the fleet vehicles in the related carbon footprint record or the override value.
+Scope3EmissionsFranchises,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from the operation of franchises that is included in category 14 of the related carbon footprint record or the override value.
+Scope3EmissionsInvestments,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from investment that is included in category 15 of the related carbon footprint record or the override value.
+Scope3EmissionsPctCapitalGoods,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the production of capital goods out of the total scope 3 emissions.
+,This is a calculated field.
+Scope3EmissionsPctFranchises,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the operation of franchises out of the total scope 3 emissions.
+,This is a calculated field.
+Scope3EmissionsPctInvestments,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from investments out of the total scope 3 emissions.
+,This is a calculated field.
+Scope3EmissionsPercentage,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions out of the total emissions.
+,This is a calculated field.
+Scope3EmissionsPrivateJets,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from all the private jets in the related carbon footprint record or the override value.
+Scope3EmissionsType,Type
+,picklist
+,Properties
+,"Defaulted on create, Filter, Group, Nillable, Restricted picklist, Sort"
+,Description
+,Specifies the type of scope 3 emissions. The default value is LocationBased.
+,Possible values are:
+,LocationBased—Location-Based
+,MarketBased—Market-Based
+,The default value is LocationBased.
+Scope3EmissionsWasteGenInOper,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from the treatment and disposal of generated waste that is included in category 5 of the related carbon footprint record or the override value.
+Scope3EmssnCapitalGoodsOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the production of capital goods.
+Scope3EmssnCmclBldOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from commercial buildings.
+Scope3EmssnCommercialBuildings,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from all the commercial buildings in the related carbon footprint record or the override value.
+Scope3EmssnDataCentersOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from data centers.
+Scope3EmssnEmpCommutingOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the transportation of employees.
+Scope3EmssnEmployeeCommuting,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from the transportation of employees that is included in category 7 of the related carbon footprint record or the override value.
+Scope3EmssnFranchisesOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the operation of franchises.
+Scope3EmssnInvestmentsOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from investments.
+Scope3EmssnPctBusinessTravel,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from business travel out of the total scope 3 emissions.
+,This is a calculated field.
+Scope3EmssnPctDnstrmTrnspDstr,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the transportation and distribution of downstream leased assets out of the total scope 3 emissions.
+,This is a calculated field.
+Scope3EmssnPctEmpCommuting,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the transportation of employees out of the total scope 3 emissions.
+,This is a calculated field.
+Scope3EmssnPctUpstrmLeasedAsst,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the operation of upstream leased assets out of the total scope 3 emissions.
+,This is a calculated field.
+Scope3EmssnPctUseOfSoldPrdct,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from uncategorized sources out of the total scope 3 emissions.
+,This is a calculated field.
+Scope3EmssnUseOfSoldProducts,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from the use of sold products and services that is included in category 11 of the related carbon footprint record or the override value.
+Scope3UncategorizedEmissions,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from uncategorized sources in the related carbon footprint record or the override value.
+Scp1EmssnFleetVehiclesOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the scope 1 emissions from fleet vehicles.
+Scp2EmssnFleetVehiclesOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the scope 2 emissions from fleet vehicles.
+Scp2EmssnPrivateJetsOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the scope 2 emissions from private jets.
+Scp2LocBsdEmssnCmclBldOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the scope 2 location-based emissions from commercial buildings.
+Scp2LocBsdEmssnDataCtrOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the scope 2 location-based emissions from data centers.
+Scp2MktBsdEmssnCmclBldOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the scope 2 market-based emissions from commercial buildings.
+Scp2MktBsdEmssnDataCtrOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the scope 2 market-based emissions from data centers.
+Scp3EmssnBusinessTravelOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from business travel.
+Scp3EmssnDnstrmLeasedAssets,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from downstream leased assets that is included in category 13 of the related carbon footprint record or the override value.
+Scp3EmssnDnstrmLeasedAstOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from downstream leased assets.
+Scp3EmssnDnstrmTrnspDstrOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the transportation and distribution of downstream assets.
+Scp3EmssnDownstreamTrnspDstr,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from the transportation and distribution of downstream assets that is included in category 9 of the related carbon footprint record or the override value.
+Scp3EmssnEolSoldPrdctOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the end-of-life treatment of sold products.
+Scp3EmssnEolTreatOfSoldPrdct,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from the end-of-life treatment of sold products that is included in category 12 of the related carbon footprint record or the override value.
+Scp3EmssnFleetVehiclesOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from fleet vehicles.
+Scp3EmssnFuelEnergyActivity,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from the production of fuel and energy that is included in category 3 of the related carbon footprint record or the override values.
+Scp3EmssnFuelEnrgyActvtyOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the production of fuel and energy.
+Scp3EmssnPctDnstrmLeasedAssets,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the downstream leased assets out of the total scope 3 emissions.
+,This is a calculated field.
+Scp3EmssnPctEolTreatSoldPrdct,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the end-of-life treatment of sold products out of the total scope 3 emissions.
+,This is a calculated field.
+Scp3EmssnPctFuelEnrgyActivity,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the production of fuel and energy out of the total scope 3 emissions.
+,This is a calculated field.
+Scp3EmssnPctProcSoldProducts,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the processing of sold products out of the total scope 3 emissions.
+,This is a calculated field.
+Scp3EmssnPctPurchGoodsAndSrvcs,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the production of purchased goods and services out of the total scope 3 emissions.
+,This is a calculated field.
+Scp3EmssnPctUpstrmTrnspDstr,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the transportation and distribution of upstream leased assets out of the total scope 3 emissions.
+,This is a calculated field.
+Scp3EmssnPctWasteGenInOper,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from the treatment and disposal of generated waste out of the total scope 3 emissions.
+,This is a calculated field.
+Scp3EmssnPrivateJetsOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from private jets.
+Scp3EmssnProcSoldPrdctOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the processing of sold products.
+Scp3EmssnProcSoldProducts,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from the processing of sold products that is included in category 10 of the related carbon footprint record or the override value.
+Scp3EmssnPurchGoodsAndServices,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,"The scope 3 emissions from the production of purchased goods and services, included in category 1 associated with the carbon footprint record or the relevant override value."
+Scp3EmssnPurchGoodsSrvcsOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the production of purchased goods and services.
+Scp3EmssnUpstreamLeasedAssets,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from the operation of upstream leased assets that is included in category 8 of the related carbon footprint record or the override value.
+Scp3EmssnUpstreamTrnspDstr,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 3 emissions from the transportation and distribution of upstream leased assets that is included in category 4 of the related carbon footprint record or the override value.
+Scp3EmssnUpstrmLeasedAstOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the operation of upstream leased assets.
+Scp3EmssnUpstrmTrnspDstrOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the transportation and distribution of upstream leased assets.
+Scp3EmssnUseOfSoldPrdctOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the use of sold products and services.
+Scp3EmssnWasteGenInOperOvride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from the treatment and disposal of generated waste.
+Scp3MktEmssnFuelEnrgy,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,"The total scope 3 market-based emissions, measured in metric tons, from producing fuel and energy. These emissions are included in the category 3 of the related carbon footprint record or the override values."
+Scp3MktFuelEnrgyOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,"The scope 3 market-based emissions, measured in metric tons, that override the emissions from producing fuel and energy."
+Scp3UncategorizedEmssnOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions from uncategorized sources.
+Scp3UncatgEmssnPct,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of scope 3 emissions from uncategorized sources out of the total scope 3 emissions.
+,This is a calculated field.
+SupplementalScope3EmissionsPct,Type
+,percent
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The percentage of supplemental scope 3 emissions out of the total scope 3 emissions.
+,This is a calculated field.
+TotScope2LocBasedEmssn,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 2 location-based emissions from all the related records or the override value.
+TotScope2MarketBsdEmssn,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 2 market-based emissions from all the related records or the override value.
+TotalAllocEmissionsInTco2e,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total emissions allocated to the inventory of an account.
+,This field is a calculated field.
+TotalEmissions,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,"The total scope 1, 2, and 3 emissions."
+,This is a calculated field.
+TotalScope1And2Emissions,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 1 and 2 emissions of the related carbon footprint record.
+,This is a calculated field.
+TotalScope1Emissions,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 1 emissions from all the related energy use records and the supplemental emissions from the related carbon footprint record or the override value.
+TotalScope1EmissionsOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 1 emissions.
+TotalScope2Emissions,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total scope 2 emissions from all the related energy use records and the supplemental emissions from the related carbon footprint record or the override value.
+TotalScope2EmissionsOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 2 emissions.
+TotalScope3Emissions,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,"The total scope 3 emissions of the related carbon footprint record that’s calculated based on categorized, uncategorized, and supplemental scope 3 emissions or the override value."
+TotalScope3EmissionsOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total scope 3 emissions.
+TotalSuplScope3EmssnOverride,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The emissions value entered to override the value of the total supplemental scope 3 emissions.
+TotalSuplScp3Emissions,Type
+,double
+,Properties
+,"Filter, Nillable, Sort"
+,Description
+,The total supplemental scope 3 emissions from the related carbon footprint record or the override value.
+UniqueIdx,Type
+,string
+,Properties
+,"Filter, Group, idLookup, Nillable, Sort"
+,Description
+,The unique index for this record. This field is available in API version 57.0 and later.
+Year,Type
+,picklist
+,Properties
+,"Filter, Group, Restricted picklist, Sort"
+,Description
+,The year to which the carbon emissions inventory data corresponds.
+,Possible values are:
+,2000
+,2001
+,2002
+,2003
+,2004
+,2005
+,2006
+,2007
+,2008
+,2009
+,2010
+,2011
+,2012
+,2013
+,2014
+,2015
+,2016
+,2017
+,2018
+,2019
+,2020
+,2021
+,2022
+,2023
+,2024
+,2025
+,2026
+,2027
+,2028
+,2029
+,2030
+,2031
+,2032
+,2033
+,2034
+,2035
+,2036
+,2037
+,2038
+,2039
+,2040
+,2041
+,2042
+,2043
+,2044
+,2045
+,2046
+,2047
+,2048
+,2049
+,2050
+,2051
+,2052
+,2053
+,2054
+,2055
+,2056
+,2057
+,2058
+,2059
+,2060
+,2061
+,2062
+,2063
+,2064
+,2065
+,2066
+,2067
+,2068
+,2069
+,2070
+,2071
+,2072
+,2073
+,2074
+,2075
+,2076
+,2077
+,2078
+,2079
+,2080
+,2081
+,2082
+,2083
+,2084
+,2085
+,2086
+,2087
+,2088
+,2089
+,2090
+,2091
+,2092
+,2093
+,2094
+,2095
+,2096
+,2097
+,2098
+,2099

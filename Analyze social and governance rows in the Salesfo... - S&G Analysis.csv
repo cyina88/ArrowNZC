@@ -1,0 +1,8 @@
+Arrow Source,Key KPI Themes,Most Likely NZC Object,Mapping Status
+HR,"Headcount, FTE, Turnover, Hires",EmployeeDemographicSum,High Alignment: Arrow's counts match NZC's Employee Count (Double).
+HR,"Gender Pay Gap, Diversity, Board Composition","DivrsEquityInclSum, EmploymentCompensationSummary",High Alignment: NZC uses Diversity Category and Remuneration picklists.
+HR / InfoSec,"Health & Safety, Cyber Incidents, Data Breaches",OrgIncidentSummary,High Alignment: Arrow units (#) map to Incident Count.
+InfoSec / ESG,"Phishing training, PRI training, ESG awareness",EmployeeDevelopmentSum,Aligned: Map to Average Training Time or Employee Count by Program Category.
+Vendor Mgmt,"Payment practices, Days to pay",OrgPaymentPracSummary,High Alignment: Maps to G1 Average Number of Days to Pay Invoice.
+Tax,Tax paid by jurisdiction,TaxDisclosureSummary,High Alignment: Maps to Customer Tax Collected / Employee Tax Withheld.
+Platforms,"Volunteering, Community Donations, NPS","SocialContributionSum, EconomicPerformanceSum",Aligned: Quantitative anchors map to Total Amount.

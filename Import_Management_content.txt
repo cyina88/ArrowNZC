@@ -1,0 +1,275 @@
+Import Management
+Permission Set: NZC_Import_mangement
+
+Overview
+Our Solution provides a streamlined and efficient system for importing and handling energy usage data. The solution has been designed with a focus on flexibility and control, allowing customization based on user needs. The system is composed of four key components:
+
+Staging Object: Import record 
+
+Record splitting rules: 
+	ConsumptionSetting__mdt
+	ConsumptionMapping__mdt
+	ConsumptionGeneralMapping__mdt
+
+Record splitting settings:
+	NZCMasterSettings__c
+
+Unit conversions rules:
+	UnitConversionValue__mdt
+	ConsumptionUnitConversion__mdt
+
+Staging Object: Import record 
+The Staging Object, also known as the Import Record, serves as the initial data repository for all the raw data to be imported into the system without any modifications. This flexible structure allows users to add custom fields as needed to capture any additional data needed for import. 
+
+Record splitting rules
+Once data is imported into the Staging Object, Custom Metadata Records need to be created. These records are the rules used for splitting the Import Records into individual Energy Use Records following the Net Zero Cloud Data Model. This process allows for full control over how and where data gets moved into the Energy use objects generated. Additionally default values can be provided for fields that are optionally used if no value is present in incoming data. Support exists for external Ids, data can be split apart and matched up to Org assets based on external Id instead of having to match up salesforce Ids before importing data into salesforce. 
+
+Record splitting settings
+Consumption custom setting provides additional control over the record splitting process. This setting can be customized to meet specific needs. It provides the ability to split import records apart into individual monthly records ( if consumption data spans multiple months ) or as a single record. The record splitting process can also be optionally enabled to fire on Insert and Update of Import records as well instead of being manually batch run by default. Control exists for record deletion as well. If an import record is deleted a setting can be enabled to auto delete the energy use records that were created from it to prevent duplicate data. 
+
+Deep dive
+Import record fields:
+The staging object used to hold raw customer data.
+
+	•	Consumption Setting Type : used to select what rules this record is processed using
+	•	Should Process Import Record : checkbox used to flag this record for processing, defaulted to checked
+	•	Eur creation errors : any error encountered while processing will be captured here
+	•	Start Date : the start date this consumption data applies for
+	•	End Date : the end date this consumption data applies for
+	•	Consumption Value : the value of the consumption ( this data can be prorated )
+	•	Consumption Unit : the unit of the consumption value captured in this record
+	•	Consumption Fuel Type : Automatically pulled into the ‘Fuel type’ field on any energy use records
+	•	Emission Source Id : used to hold the asset this energy use will apply to ( this field can also be used for external Ids )
+	•	Distance Value : a field to hold any distance data ( this data can be prorated )
+	•	Distance Unit : a place to track what unit any distance data is expressed in
+	•	Additional Consumption Value : if any additional data is captured the value can be stored here. This data is not prorated 
+	•	Additional Consumption Unit : if any additional data is captured for reporting, its unit could be stored here
+	•	Additional Text Tag : can be used to hold and extra text data a customer could want
+
+ImportRecord__c  custom field:
+	This field exists on all energy use objects, it is used to provide a lookup to the import record that the energy use record was generated from. 
+
+Consumption Setting ( custom metadata ) fields:
+This is the base ruleset that determines what object gets created and where the basic required fields go to
+
+	•	Energy use object type: used to determine what type of object to create for this ruleset ( use object api name )
+	•	External Id Field Name: used to match assets based on external Id instead of salesforce Id, specify the external Id field name on the object to match.
+	•	Consumption Unit Fieldname: used to specify what field to insert units into on the created record
+	•	Consumption Value fieldname: used to provide a field name to insert the data values into on the new record
+	•	Distance Unit Fieldname: used to specify where to put distance units on the new record
+	•	Distance Value Fieldname: used to specify where to put distance values on the new record
+	•	AdditionalConsumptionUnitFieldName: used to express where to place any additional units on the new record ( common example is currency data )	
+	•	AdditionalConsumptionValuefieldName: used to express where to place any additional consumption values on the new record ( common example is cost )
+	•	Adtl Req Fieldname Destination: used to express where to place any data required on the new record
+	•	Adtl Req Fieldname Source: used to express where to get the additional data from on the import record ( if the customer adds any new fields on import record )
+
+Consumption Mapping ( custom metadata ) fields:
+This is used to move any additional data from a field the customer wants to capture on the created record. Can also be used to provide default values for fields. This is typically used to only move a single field required for a Specific data type or to provide default values. If multiple rule sets need the field moved consider using a Consumption general mapping instead. 
+	•	Consumption Setting: lookup field to ConsumptionSetting__mdt to link this mapping to a ‘ruleset’
+	•	From field name: what field on the import record do we want to pull data from?
+	•	Too field name: what field on the new record do you want to put the data into
+	•	Default value: if the source record has no data in the ‘from’ field, provide a default value. ( common use case is defaulting units, or stamping a data source )
+
+Consumption General Mapping ( custom metadata ) fields:
+This is used to move a field for a specific object type regardless of rule set. An example would be every rule set that creates a Stationary energy use, we want to move meter code over. This is useful to prevent having to make multiple Consumption mappings for  each consumption setting for the same field ( duplicate work )
+	•	ObjectName: What energy use object being created this rule is applicable to
+	•	SourceFieldName: what field on the import record we want to pull data from
+	•	DestinationField: what field on the created EUR we want to put data into
+
+NZC Master Setting ( custom setting ) fields:
+Custom Settings provide options to enable or disable the record splitting code to fire on insert or update. This means you can control whether the splitting process occurs automatically upon data import, or if it needs to be manually triggered. Additionally, Custom Settings allow the user to choose if they want the records to be split apart by month or instead create a single Energy Use Record. This offers additional flexibility in how the data is handled and presented.
+	•	Logging Enabled : toggles Developer logs, useful for debugging if the Apex malfunctions or doesn’t perform as expected.
+	•	Should Auto delete child records: toggles if energy use records created from import records get deleted when the parent import record is deleted
+	•	ShouldDerateRecords : toggles if import records get split apart by month or remain 
+	•	ShouldTriggerOnInsert : toggles if import records get processed when inserted
+	•	ShouldTriggerOnUpdate : toggles if import records get process on update
+	•	Batch Processing Size : changes the size of batches processed. 
+
+
+Unit Conversion Value ( custom metadata ) fields:
+This is used to provide the raw value for any unit conversions.
+	•	Conversion Value : the value used to convert the ‘from unit’ into the ‘to unit’
+	•	From Unit: the base unit the conversions expects to start with
+	•	Output Unit : the output unit the conversion will end with
+
+Consumption Unit Conversion ( custom metadata ) fields:
+Used to specify a field and what unit it’s expected in. 
+	•	Consumption Setting : the source rule set this unit conversion applies to
+	•	Source unit field name : what field the unit we want to compare against is in
+	•	Source value field name : what field the value is in that we want to convert
+	•	Allowed unit : what field the units must be in
+
+Proration Process:
+
+The proration process, if enabled from import management custom setting, will query the Fiscal calendar that is in the org and split records into time slices that align to the Fiscal calendar. Additionally it will slice records at the month's end as well. The result is staging records will create energy use that aligns to both a calendar year and the custom fiscal year setup in the org. The name of the Period is stamped onto each energy use record created in the Fiscal Period custom text field. The naming convention follow what the Fiscal calendar naming convention is. An example is if the org has fiscal periods renamed to be just ‘P’ the convection would be P 1 FY 2024 from the default of Period 1 FY 24
+
+Apex classes:
+	•	NZC_ConsumptionSettingsMTD
+	•	Code coverage from NZC_ConsumptionSettingsMTDTest
+	•	NZC_CalendarSplitting
+	•	Code coverage from NZC_CalendarSplittingTest
+	•	NZC_DynamicSobject
+	•	Code coverage from  NZC_DynamicSobjectTest
+	•	NZC_ImportCustomSettings
+	•	Code coverage from NZC_ImportCustomSettingsTest
+	•	NZC_ImportRecord_DataFactory
+	•	NZC_ImportRecordBatch
+	•	Code coverage from NZC_ImportRecordBatchTest
+	•	NZC_ImportRecordScheduler
+	•	Code coverage from NZC_ImportRecordSchedulerTest
+	•	NZC_ImportRecordConstants
+	•	NZC_ImportRecordDataGateway
+	•	Code coverage from NZC_ImportRecordDataGatewayTest
+	•	NZC_ImportRecordManager
+	•	Code coverage from NZC_ImportRecordManagerTest
+	•	NZC_ImportRecordProcessingController
+	•	Code coverage from NZC_ImportRecordProcessingControllerTest
+	•	NZC_ImportRecordService
+	•	Code coverage from NZC_ImportRecordServiceTest
+	•	NZC_ImportUtils
+	•	Code coverage from NZC_ImportUtilsTest
+	•	NZC_Logging
+	•	Code coverage from NZC_LoggingTest
+	•	NZC_UnitConversionUtil
+	•	Code coverage from NZC_UnitConversionUtilTest
+	•	Apex trigger NZC_ImportRecordTrigger
+	•	Code coverage from NZC_ImportRecordTriggerTest
+
+Running processing Batch:
+	The apex batch to process import records into energy use records in bulk can be run from a couple different entry points. The batch size is controlled in the master setting.
+	•	On a record page for an import record the page layout has a component named NzcImportRecordBatchStart, this provides a simple button to start the batch a shows a progress bar
+	•	By going into developer console anonymous apex and running the command NZC_ImportRecordProcessingController.clientAttemptBatchStart();
+
+Setting up scheduled run:
+	The apex batch can be set up to run as a scheduled job if desired. This is controlled from a couple different places. 
+	•	From setup menu > Scheduled Jobs > create a scheduled job for NZC_ImportRecordScheduler
+	•	By going into developer console anonymous apex and running the command System.schedule('Import scheduled batch', '<your cron exp>', new NZC_ImportRecordScheduler());
+
+Example full setup of a ruleset:
+	•	NZCMasterSettings__c record created ( if it doesn’t already exist )
+	•	DoLog__c = true
+	•	ShouldAutodeletechildrecords__c = true
+	•	ShouldDerateRecords__c = false
+	•	ShouldTriggerOnInsert__c = true
+	•	Next we need our data, the example data looks like this 
+	•	Transaction date = Jan 1, 2023
+	•	Vin number = ZNE123
+	•	Odometer reading = 156000
+	•	Odometer units = Miles
+	•	Fuel purchased = 150
+	•	Fuel center = Texas
+	•	Fuel type = Gasoline
+	•	We want to create a vehicle energy use record from this, first we need to setup vehicle asset to accept External Ids so we can use Vin number instead of salesforce Ids
+	•	On vehicle asset object create custom text field that is unique external Id ( if one doesn’t exist )
+	•	Keep track of this name
+	•	Insert our example VIN into that field ( for future matching ) ZNE123
+	•	Be sure to attach an emission factor to this asset for calculations to work
+	•	Next we need To setup the rules, we want the following mapping from the source data to the energy use record
+	•	Transaction date = start date / end date
+	•	Vin number = vehicle asset emission source
+	•	Odometer reading = distance
+	•	Odometer units = distance unit
+	•	Fuel purchased = fuel consumption
+	•	Fuel center = Cost Center 
+	•	Fuel type = fuel type
+	•	We then create a ConsumptionSetting__mdt rule where:
+	•	Label = exampleVehicle
+	•	Energy use object type = VehicleAssetEnrgyUse
+	•	Consumption Value fieldname = FuelConsumption
+	•	Consumption Unit fieldname = FuelConsumptionUnit 
+	•	Distance Value Fieldname = Distance
+	•	Distance Unit Fieldname = DistanceUnit
+	•	External Id Field Name = use the API name of the external Id field we made
+	•	We also need to create some ConsumptionMapping__mdt for additional fields for remaining fields not covered by the base rule we created.
+	•	We are only importing start date, we want end date to match it so we create a rule to map it over
+	•	Label = end date
+	•	Consumption Setting = exampleVehicle
+	•	From field name = StartDate__c ( pulling from import record )
+	•	Too field name = EndDate ( putting into energy use record )
+	•	Default value = leave blank
+	•	Fuel consumption has no units from source we want to default it
+	•	Label = fuel unit
+	•	Consumption Setting = exampleVehicle
+	•	From field name = leave blank
+	•	Too field name = FuelConsumptionUnit ( field on energy use )
+	•	Default value = Liters
+	•	Fuel center needs to be mapped to Cost center 
+	•	Label = cost center 
+	•	Consumption Setting = exampleVehicle
+	•	From field name = Additional_Text_Tag__c ( field on import record )
+	•	Too field name = CostCenter ( field on energy use )
+	•	Default value = leave blank
+	•	Now our rules are all setup, we need to create an import record to take advantage of this rule set. We can either create a record manually or import data into the import record object, The mapping would look like this ( using source data field names => import record field names). 
+	•	Fuel center => Additional Text Tag
+	•	Fuel type => Consumption Fuel Type
+	•	‘exampleVehicle’ => Consumption Setting Type
+	•	We would need to manually add this value, this value is what selects what ruleset gets applied to this import record.
+	•	Fuel purchased => Consumption Value
+	•	Odometer units => Distance Unit
+	•	Odometer reading => Distance Value
+	•	Vin number => Emission Source Id
+	•	Transaction date => Start Date
+	•	Save the record, it should then generate a Vehicle energy use record with all the data we provided linked to the asset we setup and the lookup populated back to the import record we created it from. 
+	•	On the import record if any errors are present and energy use was not created, fix the errors expressed in CreationErrors__c field on import record. Then rerun the batch and process it again. ( only if the update trigger is not enabled, as it will do this processing on any update automatically ) 
+
+How it works full explanation:
+	•	After MTD rules are created and import records are created:
+	•	If the insert / update setting is enabled the following process kicks off automatically, otherwise it has to be manually batch fired. 
+	•	All existing energy use records linked to the Import records being processed are deleted to start, this prevents duplicate records and lets us start fresh every time. The way these records are chosen is based on the lookup field importRecord__c on any of the energy use objects matching the import record Ids we are processing. 
+	•	All the asset Ids provided in the Import records being processed are queried to get the names from org assets for later when we Name the new energy use records created.
+	•	Any unit conversions required happens now before any record splitting. Records are updated in memory only and not saved to the database, Meaning that energy use records will be in the new units, but the source Import record data remains in the same unit so Raw customer data remains untouched.
+	•	Next import records are split out into energy use records of the object type the user input into the Rules MTD. If the custom setting for Derate of consumption is enabled, an energy use record is created for each month Between the import record start and end date if derate is not enabled, only a single energy use is created. 
+	•	Basic fields are stamped onto the new records, Start date, end date, and the Id of the import record it's created from. A name is generated based on the asset We queried in the beginning of the process
+	•	Next billing averages are generated, we take the total consumption of the distance and consumption values fields and average out how much would be used everyday based on the range of start and end dates. 
+	•	If derate is enabled each child energy use record spanning a month is multiplied by this average for how many days are in the month destination field is controlled by rules MTD
+	•	If derate is not enabled then only one energy use is created and the entire billing average is allocated to it destination field is controlled by rules MTD
+	•	If the generated energy use record is a type that requires fuel type, its stamped with the fuel type in the import records field ConsumptionFuelType__c controlled by rules MTD
+	•	If an external Id field is provided in the Rules MTD we create a reference to the object and attach it to the energy use now as the asset, otherwise we just use the emission source Id in the Import record from the field SrcId__c. 
+	•	Units are stamped for consumption and distance traveled if populated on import record. Rules MTD controls destination. 
+	•	Any additional consumption and units are stamped from Additional_Consumption_Value__c, Additional_Consumption_Unit__c import fields onto the new energy use records, where they get stamped to is controlled by the rules MTD
+	•	Any field specified in AdtlReqFieldNameSource__c or AdtlReqFieldNameDestination__c in the Rule gets moved to its specified field name on the new record if populated. 
+	•	All the base fields have now moved over and the new energy use records should have enough information to calculate at this point ( they don’t get inserted yet until after mapping rules though ). 
+	•	If any Mapping rules are setup to pull additional fields they happen at this point
+	•	Any mapping rules applicable to the Rules MTD used get loaded,the value in ‘from field’ is used as a field name on the import record and the value extracted. Once extracted the ‘to field’ name is used to try to insert this data into that field name on the new Energy use record. If no value exists in the ‘from field’ and a default value is provided it will be used instead. 
+	•	Default values are useful for providing a default fuel type if source data does not have it. Or for moving any fields around that the base ruleset doesn’t account for (example: additional dates, values or providing default units for a field)
+	•	All the new energy use records are now Chunk sorted to prevent insert errors
+	•	Once sorted they are inserted into the database, If some records error, other records will still be able to insert without rollback. 
+	•	Any errors encountered from inserting or at any point during the entire process are now attached to the import record that caused them, in the ‘Creation errors’ field
+	•	Any records with an error have the ‘Should process’ flag checked so they get re-run on the next cycle. If no errors occurred then the flag is turned off. 
+	•	If an import record is deleted after child energy use was already created, If the custom setting for ‘delete child records’ is enabled the child energy use records will be deleted first along with the import record. If any record fails to delete the entire transaction is rolled back to prevent any orphaned records.
+
+
+Diagrams:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

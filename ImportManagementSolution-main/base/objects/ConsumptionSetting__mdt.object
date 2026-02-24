@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>A template to split Import records into a specified Energy use record</description>
+    <fields>
+        <fullName>AdditionalConsumptionUnitFieldName__c</fullName>
+        <description>Name of the field to put Additional consumption units into</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>Name of the field to put Additional consumption units into</inlineHelpText>
+        <label>AdditionalConsumptionUnitFieldName</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>AdditionalConsumptionValuefieldName__c</fullName>
+        <description>Name of field to put Non derated Additional consumption values into</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>Name of field to put Non derated Additional consumption values into</inlineHelpText>
+        <label>AdditionalConsumptionValuefieldName</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>AdtlReqFieldNameDestination__c</fullName>
+        <description>An additional field name to populate on the EUR record</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>An additional field name to populate on the EUR record</inlineHelpText>
+        <label>Adtl Req Fieldname Destination</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>AdtlReqFieldNameSource__c</fullName>
+        <description>The fieldName on import record for additional data to pull across</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The fieldName on import record for additional data to pull across</inlineHelpText>
+        <label>Adtl Req Fieldname Source</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>ConsumptionUnitFieldName__c</fullName>
+        <description>The field name on the generated EUR to insert units into</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The field name on the generated EUR to insert units into</inlineHelpText>
+        <label>Consumption Unit Fieldname</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>ConsumptionValuefieldName__c</fullName>
+        <description>The field name on the generated EUR to insert consumption amounts into</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The field name on the generated EUR to insert consumption amounts into</inlineHelpText>
+        <label>Consumption Value fieldname</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>DistanceUnitFieldName__c</fullName>
+        <description>The field name of the generated record to put any distance units into</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The field name of the generated record to put any distance units into</inlineHelpText>
+        <label>Distance Unit Fieldname</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>DistanceValueFieldName__c</fullName>
+        <description>The field name of the generated record to insert distance values into</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The field name of the generated record to insert distance values into</inlineHelpText>
+        <label>Distance Value Fieldname</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>EURObjType__c</fullName>
+        <description>What type of energy use record should be created</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>What type of energy use record should be created</inlineHelpText>
+        <label>Energy use object type</label>
+        <length>100</length>
+        <required>true</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>ExternalIdFieldName__c</fullName>
+        <description>The external Id field name on the asset record</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>The external Id field name on the asset record</inlineHelpText>
+        <label>External Id Field Name</label>
+        <length>75</length>
+        <required>false</required>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>isActive__c</fullName>
+        <defaultValue>true</defaultValue>
+        <description>is this an active rule that can be utilized</description>
+        <externalId>false</externalId>
+        <fieldManageability>DeveloperControlled</fieldManageability>
+        <inlineHelpText>is this an active rule that can be utilized</inlineHelpText>
+        <label>isActive</label>
+        <type>Checkbox</type>
+    </fields>
+    <label>Consumption Setting</label>
+    <pluralLabel>Consumption Settings</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>
